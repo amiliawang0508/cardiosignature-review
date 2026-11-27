@@ -1,0 +1,44 @@
+{
+  "patient_groups": 32,
+  "review_budget": 0.1,
+  "replicates": 2000,
+  "method": "Paired patient bootstrap of already allocated queue outcomes",
+  "comparisons": {
+    "vs_rr_same_queue": {
+      "pvc_difference": 2072,
+      "recall_difference": 0.10353270374256733,
+      "ci95_lower": -0.05980501176668765,
+      "ci95_upper": 0.24337903883022693
+    },
+    "vs_original_statistics_same_queue": {
+      "pvc_difference": 2171,
+      "recall_difference": 0.10847948833258382,
+      "ci95_lower": 0.024381558276476253,
+      "ci95_upper": 0.21986931400493978
+    },
+    "vs_original_statistics_per_record": {
+      "pvc_difference": 5323,
+      "recall_difference": 0.26597711487533104,
+      "ci95_lower": 0.08982283590094264,
+      "ci95_upper": 0.43070639035485875
+    },
+    "vs_candidate_per_record": {
+      "pvc_difference": 4708,
+      "recall_difference": 0.23524708939189526,
+      "ci95_lower": 0.045380296461637576,
+      "ci95_upper": 0.4110427444141547
+    },
+    "vs_candidate_shared": {
+      "pvc_difference": -1989,
+      "recall_difference": -0.09938539949033129,
+      "ci95_lower": -0.16478415189475254,
+      "ci95_upper": -0.03492883379131756
+    },
+    "vs_candidate_l3_same_queue": {
+      "pvc_difference": 150,
+      "recall_difference": 0.00749512816669165,
+      "ci95_lower": -0.02102456043193527,
+      "ci95_upper": 0.03397515477642096
+    }
+  }
+}

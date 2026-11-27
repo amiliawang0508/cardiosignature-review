@@ -1,0 +1,2701 @@
+model,budget,queue,record,reviewed,found,reference_pvc
+RR only,0.05,Per-record,I01,149,108,344
+RR only,0.05,Per-record,I02,135,80,229
+RR only,0.05,Per-record,I03,127,76,125
+RR only,0.05,Per-record,I04,124,50,121
+RR only,0.05,Per-record,I05,79,61,247
+RR only,0.05,Per-record,I06,125,7,9
+RR only,0.05,Per-record,I07,136,1,1
+RR only,0.05,Per-record,I08,107,100,351
+RR only,0.05,Per-record,I09,150,37,41
+RR only,0.05,Per-record,I10,182,75,83
+RR only,0.05,Per-record,I11,106,4,4
+RR only,0.05,Per-record,I12,141,6,6
+RR only,0.05,Per-record,I13,102,7,230
+RR only,0.05,Per-record,I14,94,29,64
+RR only,0.05,Per-record,I15,132,3,3
+RR only,0.05,Per-record,I16,77,2,2
+RR only,0.05,Per-record,I17,81,25,27
+RR only,0.05,Per-record,I18,155,137,366
+RR only,0.05,Per-record,I19,101,101,850
+RR only,0.05,Per-record,I20,130,10,111
+RR only,0.05,Per-record,I21,110,6,8
+RR only,0.05,Per-record,I22,153,15,185
+RR only,0.05,Per-record,I23,111,13,13
+RR only,0.05,Per-record,I24,129,6,6
+RR only,0.05,Per-record,I25,86,4,5
+RR only,0.05,Per-record,I26,76,3,4
+RR only,0.05,Per-record,I27,131,131,720
+RR only,0.05,Per-record,I28,86,4,4
+RR only,0.05,Per-record,I29,132,129,783
+RR only,0.05,Per-record,I30,123,122,756
+RR only,0.05,Per-record,I31,160,158,1365
+RR only,0.05,Per-record,I32,82,55,57
+RR only,0.05,Per-record,I33,92,0,1
+RR only,0.05,Per-record,I34,98,0,0
+RR only,0.05,Per-record,I35,184,183,458
+RR only,0.05,Per-record,I36,196,194,450
+RR only,0.05,Per-record,I37,124,124,452
+RR only,0.05,Per-record,I38,135,131,545
+RR only,0.05,Per-record,I39,89,89,313
+RR only,0.05,Per-record,I40,137,43,92
+RR only,0.05,Per-record,I41,82,1,1
+RR only,0.05,Per-record,I42,156,156,1554
+RR only,0.05,Per-record,I43,111,111,1120
+RR only,0.05,Per-record,I44,125,125,684
+RR only,0.05,Per-record,I45,97,97,491
+RR only,0.05,Per-record,I46,133,130,422
+RR only,0.05,Per-record,I47,98,45,93
+RR only,0.05,Per-record,I48,118,117,235
+RR only,0.05,Per-record,I49,108,14,27
+RR only,0.05,Per-record,I50,150,0,4
+RR only,0.05,Per-record,I51,139,139,803
+RR only,0.05,Per-record,I52,88,88,137
+RR only,0.05,Per-record,I53,114,114,1111
+RR only,0.05,Per-record,I54,129,6,22
+RR only,0.05,Per-record,I55,108,8,17
+RR only,0.05,Per-record,I56,86,5,7
+RR only,0.05,Per-record,I57,49,6,21
+RR only,0.05,Per-record,I58,117,11,12
+RR only,0.05,Per-record,I59,108,67,81
+RR only,0.05,Per-record,I60,124,0,0
+RR only,0.05,Per-record,I61,73,0,0
+RR only,0.05,Per-record,I62,114,70,795
+RR only,0.05,Per-record,I63,100,82,138
+RR only,0.05,Per-record,I64,96,20,23
+RR only,0.05,Per-record,I65,132,130,382
+RR only,0.05,Per-record,I66,116,108,200
+RR only,0.05,Per-record,I67,149,146,531
+RR only,0.05,Per-record,I68,133,122,161
+RR only,0.05,Per-record,I69,109,108,167
+RR only,0.05,Per-record,I70,84,0,0
+RR only,0.05,Per-record,I71,84,0,0
+RR only,0.05,Per-record,I72,114,113,386
+RR only,0.05,Per-record,I73,100,68,70
+RR only,0.05,Per-record,I74,121,111,274
+RR only,0.05,Per-record,I75,106,106,613
+RR only,0.05,Shared,I01,315,234,344
+RR only,0.05,Shared,I02,48,43,229
+RR only,0.05,Shared,I03,74,41,125
+RR only,0.05,Shared,I04,49,22,121
+RR only,0.05,Shared,I05,55,45,247
+RR only,0.05,Shared,I06,4,2,9
+RR only,0.05,Shared,I07,0,0,1
+RR only,0.05,Shared,I08,170,145,351
+RR only,0.05,Shared,I09,9,8,41
+RR only,0.05,Shared,I10,23,1,83
+RR only,0.05,Shared,I11,11,3,4
+RR only,0.05,Shared,I12,0,0,6
+RR only,0.05,Shared,I13,7,7,230
+RR only,0.05,Shared,I14,0,0,64
+RR only,0.05,Shared,I15,1,1,3
+RR only,0.05,Shared,I16,6,2,2
+RR only,0.05,Shared,I17,11,8,27
+RR only,0.05,Shared,I18,17,12,366
+RR only,0.05,Shared,I19,687,680,850
+RR only,0.05,Shared,I20,25,5,111
+RR only,0.05,Shared,I21,14,4,8
+RR only,0.05,Shared,I22,13,4,185
+RR only,0.05,Shared,I23,13,13,13
+RR only,0.05,Shared,I24,5,5,6
+RR only,0.05,Shared,I25,4,1,5
+RR only,0.05,Shared,I26,2,1,4
+RR only,0.05,Shared,I27,271,271,720
+RR only,0.05,Shared,I28,1,1,4
+RR only,0.05,Shared,I29,275,268,783
+RR only,0.05,Shared,I30,345,344,756
+RR only,0.05,Shared,I31,221,217,1365
+RR only,0.05,Shared,I32,21,13,57
+RR only,0.05,Shared,I33,538,0,1
+RR only,0.05,Shared,I34,480,0,0
+RR only,0.05,Shared,I35,22,22,458
+RR only,0.05,Shared,I36,18,18,450
+RR only,0.05,Shared,I37,225,225,452
+RR only,0.05,Shared,I38,121,117,545
+RR only,0.05,Shared,I39,263,262,313
+RR only,0.05,Shared,I40,33,3,92
+RR only,0.05,Shared,I41,2,1,1
+RR only,0.05,Shared,I42,251,251,1554
+RR only,0.05,Shared,I43,1026,1022,1120
+RR only,0.05,Shared,I44,42,42,684
+RR only,0.05,Shared,I45,464,464,491
+RR only,0.05,Shared,I46,57,57,422
+RR only,0.05,Shared,I47,42,37,93
+RR only,0.05,Shared,I48,61,60,235
+RR only,0.05,Shared,I49,32,12,27
+RR only,0.05,Shared,I50,2,0,4
+RR only,0.05,Shared,I51,248,247,803
+RR only,0.05,Shared,I52,135,135,137
+RR only,0.05,Shared,I53,782,781,1111
+RR only,0.05,Shared,I54,86,6,22
+RR only,0.05,Shared,I55,13,6,17
+RR only,0.05,Shared,I56,17,5,7
+RR only,0.05,Shared,I57,2,0,21
+RR only,0.05,Shared,I58,0,0,12
+RR only,0.05,Shared,I59,7,4,81
+RR only,0.05,Shared,I60,0,0,0
+RR only,0.05,Shared,I61,0,0,0
+RR only,0.05,Shared,I62,12,9,795
+RR only,0.05,Shared,I63,33,24,138
+RR only,0.05,Shared,I64,9,4,23
+RR only,0.05,Shared,I65,126,124,382
+RR only,0.05,Shared,I66,80,77,200
+RR only,0.05,Shared,I67,101,98,531
+RR only,0.05,Shared,I68,13,8,161
+RR only,0.05,Shared,I69,171,166,167
+RR only,0.05,Shared,I70,127,0,0
+RR only,0.05,Shared,I71,34,0,0
+RR only,0.05,Shared,I72,263,258,386
+RR only,0.05,Shared,I73,71,47,70
+RR only,0.05,Shared,I74,6,2,274
+RR only,0.05,Shared,I75,26,26,613
+RR only,0.05,Minimum coverage + shared,I01,152,111,344
+RR only,0.05,Minimum coverage + shared,I02,68,62,229
+RR only,0.05,Minimum coverage + shared,I03,64,37,125
+RR only,0.05,Minimum coverage + shared,I04,62,27,121
+RR only,0.05,Minimum coverage + shared,I05,43,36,247
+RR only,0.05,Minimum coverage + shared,I06,63,7,9
+RR only,0.05,Minimum coverage + shared,I07,68,1,1
+RR only,0.05,Minimum coverage + shared,I08,122,113,351
+RR only,0.05,Minimum coverage + shared,I09,75,31,41
+RR only,0.05,Minimum coverage + shared,I10,91,47,83
+RR only,0.05,Minimum coverage + shared,I11,53,4,4
+RR only,0.05,Minimum coverage + shared,I12,71,5,6
+RR only,0.05,Minimum coverage + shared,I13,51,7,230
+RR only,0.05,Minimum coverage + shared,I14,47,0,64
+RR only,0.05,Minimum coverage + shared,I15,66,3,3
+RR only,0.05,Minimum coverage + shared,I16,39,2,2
+RR only,0.05,Minimum coverage + shared,I17,41,16,27
+RR only,0.05,Minimum coverage + shared,I18,78,70,366
+RR only,0.05,Minimum coverage + shared,I19,650,647,850
+RR only,0.05,Minimum coverage + shared,I20,65,7,111
+RR only,0.05,Minimum coverage + shared,I21,55,4,8
+RR only,0.05,Minimum coverage + shared,I22,77,6,185
+RR only,0.05,Minimum coverage + shared,I23,56,13,13
+RR only,0.05,Minimum coverage + shared,I24,65,6,6
+RR only,0.05,Minimum coverage + shared,I25,43,4,5
+RR only,0.05,Minimum coverage + shared,I26,38,3,4
+RR only,0.05,Minimum coverage + shared,I27,66,66,720
+RR only,0.05,Minimum coverage + shared,I28,43,4,4
+RR only,0.05,Minimum coverage + shared,I29,173,169,783
+RR only,0.05,Minimum coverage + shared,I30,263,262,756
+RR only,0.05,Minimum coverage + shared,I31,138,136,1365
+RR only,0.05,Minimum coverage + shared,I32,41,22,57
+RR only,0.05,Minimum coverage + shared,I33,340,0,1
+RR only,0.05,Minimum coverage + shared,I34,269,0,0
+RR only,0.05,Minimum coverage + shared,I35,92,92,458
+RR only,0.05,Minimum coverage + shared,I36,98,97,450
+RR only,0.05,Minimum coverage + shared,I37,101,101,452
+RR only,0.05,Minimum coverage + shared,I38,68,64,545
+RR only,0.05,Minimum coverage + shared,I39,246,245,313
+RR only,0.05,Minimum coverage + shared,I40,69,12,92
+RR only,0.05,Minimum coverage + shared,I41,41,1,1
+RR only,0.05,Minimum coverage + shared,I42,122,122,1554
+RR only,0.05,Minimum coverage + shared,I43,974,971,1120
+RR only,0.05,Minimum coverage + shared,I44,63,63,684
+RR only,0.05,Minimum coverage + shared,I45,409,409,491
+RR only,0.05,Minimum coverage + shared,I46,67,67,422
+RR only,0.05,Minimum coverage + shared,I47,49,41,93
+RR only,0.05,Minimum coverage + shared,I48,59,58,235
+RR only,0.05,Minimum coverage + shared,I49,54,13,27
+RR only,0.05,Minimum coverage + shared,I50,75,0,4
+RR only,0.05,Minimum coverage + shared,I51,129,129,803
+RR only,0.05,Minimum coverage + shared,I52,122,122,137
+RR only,0.05,Minimum coverage + shared,I53,712,711,1111
+RR only,0.05,Minimum coverage + shared,I54,65,6,22
+RR only,0.05,Minimum coverage + shared,I55,54,8,17
+RR only,0.05,Minimum coverage + shared,I56,43,5,7
+RR only,0.05,Minimum coverage + shared,I57,25,6,21
+RR only,0.05,Minimum coverage + shared,I58,59,11,12
+RR only,0.05,Minimum coverage + shared,I59,54,34,81
+RR only,0.05,Minimum coverage + shared,I60,62,0,0
+RR only,0.05,Minimum coverage + shared,I61,37,0,0
+RR only,0.05,Minimum coverage + shared,I62,57,34,795
+RR only,0.05,Minimum coverage + shared,I63,50,40,138
+RR only,0.05,Minimum coverage + shared,I64,48,20,23
+RR only,0.05,Minimum coverage + shared,I65,90,88,382
+RR only,0.05,Minimum coverage + shared,I66,58,56,200
+RR only,0.05,Minimum coverage + shared,I67,75,73,531
+RR only,0.05,Minimum coverage + shared,I68,67,59,161
+RR only,0.05,Minimum coverage + shared,I69,168,166,167
+RR only,0.05,Minimum coverage + shared,I70,122,0,0
+RR only,0.05,Minimum coverage + shared,I71,42,0,0
+RR only,0.05,Minimum coverage + shared,I72,212,211,386
+RR only,0.05,Minimum coverage + shared,I73,50,43,70
+RR only,0.05,Minimum coverage + shared,I74,61,52,274
+RR only,0.05,Minimum coverage + shared,I75,53,53,613
+RR only,0.1,Per-record,I01,297,223,344
+RR only,0.1,Per-record,I02,269,104,229
+RR only,0.1,Per-record,I03,254,117,125
+RR only,0.1,Per-record,I04,248,84,121
+RR only,0.1,Per-record,I05,157,128,247
+RR only,0.1,Per-record,I06,249,7,9
+RR only,0.1,Per-record,I07,271,1,1
+RR only,0.1,Per-record,I08,214,176,351
+RR only,0.1,Per-record,I09,300,39,41
+RR only,0.1,Per-record,I10,363,76,83
+RR only,0.1,Per-record,I11,211,4,4
+RR only,0.1,Per-record,I12,281,6,6
+RR only,0.1,Per-record,I13,203,59,230
+RR only,0.1,Per-record,I14,187,64,64
+RR only,0.1,Per-record,I15,264,3,3
+RR only,0.1,Per-record,I16,153,2,2
+RR only,0.1,Per-record,I17,161,25,27
+RR only,0.1,Per-record,I18,309,239,366
+RR only,0.1,Per-record,I19,202,202,850
+RR only,0.1,Per-record,I20,260,29,111
+RR only,0.1,Per-record,I21,219,7,8
+RR only,0.1,Per-record,I22,305,54,185
+RR only,0.1,Per-record,I23,221,13,13
+RR only,0.1,Per-record,I24,257,6,6
+RR only,0.1,Per-record,I25,172,4,5
+RR only,0.1,Per-record,I26,151,3,4
+RR only,0.1,Per-record,I27,261,261,720
+RR only,0.1,Per-record,I28,172,4,4
+RR only,0.1,Per-record,I29,264,257,783
+RR only,0.1,Per-record,I30,246,245,756
+RR only,0.1,Per-record,I31,319,314,1365
+RR only,0.1,Per-record,I32,163,57,57
+RR only,0.1,Per-record,I33,184,0,1
+RR only,0.1,Per-record,I34,195,0,0
+RR only,0.1,Per-record,I35,368,293,458
+RR only,0.1,Per-record,I36,391,259,450
+RR only,0.1,Per-record,I37,247,247,452
+RR only,0.1,Per-record,I38,270,266,545
+RR only,0.1,Per-record,I39,178,178,313
+RR only,0.1,Per-record,I40,273,91,92
+RR only,0.1,Per-record,I41,164,1,1
+RR only,0.1,Per-record,I42,311,309,1554
+RR only,0.1,Per-record,I43,221,221,1120
+RR only,0.1,Per-record,I44,250,250,684
+RR only,0.1,Per-record,I45,193,193,491
+RR only,0.1,Per-record,I46,266,263,422
+RR only,0.1,Per-record,I47,196,90,93
+RR only,0.1,Per-record,I48,236,232,235
+RR only,0.1,Per-record,I49,215,26,27
+RR only,0.1,Per-record,I50,300,0,4
+RR only,0.1,Per-record,I51,278,277,803
+RR only,0.1,Per-record,I52,175,137,137
+RR only,0.1,Per-record,I53,227,227,1111
+RR only,0.1,Per-record,I54,258,7,22
+RR only,0.1,Per-record,I55,216,9,17
+RR only,0.1,Per-record,I56,171,5,7
+RR only,0.1,Per-record,I57,97,6,21
+RR only,0.1,Per-record,I58,233,11,12
+RR only,0.1,Per-record,I59,215,72,81
+RR only,0.1,Per-record,I60,248,0,0
+RR only,0.1,Per-record,I61,146,0,0
+RR only,0.1,Per-record,I62,227,142,795
+RR only,0.1,Per-record,I63,199,106,138
+RR only,0.1,Per-record,I64,192,20,23
+RR only,0.1,Per-record,I65,264,243,382
+RR only,0.1,Per-record,I66,232,164,200
+RR only,0.1,Per-record,I67,298,275,531
+RR only,0.1,Per-record,I68,266,161,161
+RR only,0.1,Per-record,I69,218,167,167
+RR only,0.1,Per-record,I70,167,0,0
+RR only,0.1,Per-record,I71,167,0,0
+RR only,0.1,Per-record,I72,227,225,386
+RR only,0.1,Per-record,I73,200,70,70
+RR only,0.1,Per-record,I74,241,200,274
+RR only,0.1,Per-record,I75,211,211,613
+RR only,0.1,Shared,I01,781,312,344
+RR only,0.1,Shared,I02,257,93,229
+RR only,0.1,Shared,I03,260,117,125
+RR only,0.1,Shared,I04,197,65,121
+RR only,0.1,Shared,I05,87,69,247
+RR only,0.1,Shared,I06,36,7,9
+RR only,0.1,Shared,I07,55,0,1
+RR only,0.1,Shared,I08,324,273,351
+RR only,0.1,Shared,I09,51,29,41
+RR only,0.1,Shared,I10,83,39,83
+RR only,0.1,Shared,I11,88,4,4
+RR only,0.1,Shared,I12,3,2,6
+RR only,0.1,Shared,I13,105,7,230
+RR only,0.1,Shared,I14,54,0,64
+RR only,0.1,Shared,I15,6,3,3
+RR only,0.1,Shared,I16,13,2,2
+RR only,0.1,Shared,I17,34,12,27
+RR only,0.1,Shared,I18,161,143,366
+RR only,0.1,Shared,I19,809,777,850
+RR only,0.1,Shared,I20,241,23,111
+RR only,0.1,Shared,I21,164,6,8
+RR only,0.1,Shared,I22,227,22,185
+RR only,0.1,Shared,I23,13,13,13
+RR only,0.1,Shared,I24,6,6,6
+RR only,0.1,Shared,I25,7,4,5
+RR only,0.1,Shared,I26,5,1,4
+RR only,0.1,Shared,I27,714,712,720
+RR only,0.1,Shared,I28,8,4,4
+RR only,0.1,Shared,I29,600,542,783
+RR only,0.1,Shared,I30,575,571,756
+RR only,0.1,Shared,I31,819,813,1365
+RR only,0.1,Shared,I32,62,37,57
+RR only,0.1,Shared,I33,590,0,1
+RR only,0.1,Shared,I34,532,0,0
+RR only,0.1,Shared,I35,119,119,458
+RR only,0.1,Shared,I36,89,89,450
+RR only,0.1,Shared,I37,400,400,452
+RR only,0.1,Shared,I38,358,354,545
+RR only,0.1,Shared,I39,299,298,313
+RR only,0.1,Shared,I40,244,86,92
+RR only,0.1,Shared,I41,11,1,1
+RR only,0.1,Shared,I42,570,568,1554
+RR only,0.1,Shared,I43,1085,1081,1120
+RR only,0.1,Shared,I44,575,574,684
+RR only,0.1,Shared,I45,483,483,491
+RR only,0.1,Shared,I46,173,170,422
+RR only,0.1,Shared,I47,89,45,93
+RR only,0.1,Shared,I48,206,204,235
+RR only,0.1,Shared,I49,148,21,27
+RR only,0.1,Shared,I50,19,0,4
+RR only,0.1,Shared,I51,564,562,803
+RR only,0.1,Shared,I52,137,137,137
+RR only,0.1,Shared,I53,1034,1027,1111
+RR only,0.1,Shared,I54,363,9,22
+RR only,0.1,Shared,I55,17,6,17
+RR only,0.1,Shared,I56,38,5,7
+RR only,0.1,Shared,I57,8,3,21
+RR only,0.1,Shared,I58,8,6,12
+RR only,0.1,Shared,I59,46,27,81
+RR only,0.1,Shared,I60,1,0,0
+RR only,0.1,Shared,I61,1,0,0
+RR only,0.1,Shared,I62,33,22,795
+RR only,0.1,Shared,I63,60,49,138
+RR only,0.1,Shared,I64,24,13,23
+RR only,0.1,Shared,I65,245,229,382
+RR only,0.1,Shared,I66,175,140,200
+RR only,0.1,Shared,I67,314,290,531
+RR only,0.1,Shared,I68,194,161,161
+RR only,0.1,Shared,I69,182,167,167
+RR only,0.1,Shared,I70,128,0,0
+RR only,0.1,Shared,I71,72,0,0
+RR only,0.1,Shared,I72,362,349,386
+RR only,0.1,Shared,I73,89,61,70
+RR only,0.1,Shared,I74,40,31,274
+RR only,0.1,Shared,I75,464,464,613
+RR only,0.1,Minimum coverage + shared,I01,593,305,344
+RR only,0.1,Minimum coverage + shared,I02,235,88,229
+RR only,0.1,Minimum coverage + shared,I03,194,108,125
+RR only,0.1,Minimum coverage + shared,I04,138,55,121
+RR only,0.1,Minimum coverage + shared,I05,79,61,247
+RR only,0.1,Minimum coverage + shared,I06,125,7,9
+RR only,0.1,Minimum coverage + shared,I07,136,1,1
+RR only,0.1,Minimum coverage + shared,I08,261,213,351
+RR only,0.1,Minimum coverage + shared,I09,150,37,41
+RR only,0.1,Minimum coverage + shared,I10,182,75,83
+RR only,0.1,Minimum coverage + shared,I11,106,4,4
+RR only,0.1,Minimum coverage + shared,I12,141,6,6
+RR only,0.1,Minimum coverage + shared,I13,102,7,230
+RR only,0.1,Minimum coverage + shared,I14,94,29,64
+RR only,0.1,Minimum coverage + shared,I15,132,3,3
+RR only,0.1,Minimum coverage + shared,I16,77,2,2
+RR only,0.1,Minimum coverage + shared,I17,81,25,27
+RR only,0.1,Minimum coverage + shared,I18,155,137,366
+RR only,0.1,Minimum coverage + shared,I19,736,718,850
+RR only,0.1,Minimum coverage + shared,I20,197,15,111
+RR only,0.1,Minimum coverage + shared,I21,130,6,8
+RR only,0.1,Minimum coverage + shared,I22,153,15,185
+RR only,0.1,Minimum coverage + shared,I23,111,13,13
+RR only,0.1,Minimum coverage + shared,I24,129,6,6
+RR only,0.1,Minimum coverage + shared,I25,86,4,5
+RR only,0.1,Minimum coverage + shared,I26,76,3,4
+RR only,0.1,Minimum coverage + shared,I27,687,686,720
+RR only,0.1,Minimum coverage + shared,I28,86,4,4
+RR only,0.1,Minimum coverage + shared,I29,488,460,783
+RR only,0.1,Minimum coverage + shared,I30,502,500,756
+RR only,0.1,Minimum coverage + shared,I31,586,580,1365
+RR only,0.1,Minimum coverage + shared,I32,82,55,57
+RR only,0.1,Minimum coverage + shared,I33,579,0,1
+RR only,0.1,Minimum coverage + shared,I34,526,0,0
+RR only,0.1,Minimum coverage + shared,I35,184,183,458
+RR only,0.1,Minimum coverage + shared,I36,196,194,450
+RR only,0.1,Minimum coverage + shared,I37,361,361,452
+RR only,0.1,Minimum coverage + shared,I38,281,277,545
+RR only,0.1,Minimum coverage + shared,I39,290,289,313
+RR only,0.1,Minimum coverage + shared,I40,163,58,92
+RR only,0.1,Minimum coverage + shared,I41,82,1,1
+RR only,0.1,Minimum coverage + shared,I42,366,364,1554
+RR only,0.1,Minimum coverage + shared,I43,1057,1053,1120
+RR only,0.1,Minimum coverage + shared,I44,475,474,684
+RR only,0.1,Minimum coverage + shared,I45,481,481,491
+RR only,0.1,Minimum coverage + shared,I46,133,130,422
+RR only,0.1,Minimum coverage + shared,I47,98,45,93
+RR only,0.1,Minimum coverage + shared,I48,154,153,235
+RR only,0.1,Minimum coverage + shared,I49,114,16,27
+RR only,0.1,Minimum coverage + shared,I50,150,0,4
+RR only,0.1,Minimum coverage + shared,I51,467,465,803
+RR only,0.1,Minimum coverage + shared,I52,137,137,137
+RR only,0.1,Minimum coverage + shared,I53,932,927,1111
+RR only,0.1,Minimum coverage + shared,I54,225,7,22
+RR only,0.1,Minimum coverage + shared,I55,108,8,17
+RR only,0.1,Minimum coverage + shared,I56,86,5,7
+RR only,0.1,Minimum coverage + shared,I57,49,6,21
+RR only,0.1,Minimum coverage + shared,I58,117,11,12
+RR only,0.1,Minimum coverage + shared,I59,108,67,81
+RR only,0.1,Minimum coverage + shared,I60,124,0,0
+RR only,0.1,Minimum coverage + shared,I61,73,0,0
+RR only,0.1,Minimum coverage + shared,I62,114,70,795
+RR only,0.1,Minimum coverage + shared,I63,100,82,138
+RR only,0.1,Minimum coverage + shared,I64,96,20,23
+RR only,0.1,Minimum coverage + shared,I65,201,196,382
+RR only,0.1,Minimum coverage + shared,I66,120,111,200
+RR only,0.1,Minimum coverage + shared,I67,217,207,531
+RR only,0.1,Minimum coverage + shared,I68,174,156,161
+RR only,0.1,Minimum coverage + shared,I69,177,167,167
+RR only,0.1,Minimum coverage + shared,I70,128,0,0
+RR only,0.1,Minimum coverage + shared,I71,84,0,0
+RR only,0.1,Minimum coverage + shared,I72,327,315,386
+RR only,0.1,Minimum coverage + shared,I73,100,68,70
+RR only,0.1,Minimum coverage + shared,I74,121,111,274
+RR only,0.1,Minimum coverage + shared,I75,329,329,613
+RR only,0.2,Per-record,I01,594,305,344
+RR only,0.2,Per-record,I02,537,229,229
+RR only,0.2,Per-record,I03,507,123,125
+RR only,0.2,Per-record,I04,496,99,121
+RR only,0.2,Per-record,I05,313,197,247
+RR only,0.2,Per-record,I06,498,7,9
+RR only,0.2,Per-record,I07,541,1,1
+RR only,0.2,Per-record,I08,428,349,351
+RR only,0.2,Per-record,I09,600,39,41
+RR only,0.2,Per-record,I10,726,76,83
+RR only,0.2,Per-record,I11,421,4,4
+RR only,0.2,Per-record,I12,562,6,6
+RR only,0.2,Per-record,I13,405,196,230
+RR only,0.2,Per-record,I14,374,64,64
+RR only,0.2,Per-record,I15,527,3,3
+RR only,0.2,Per-record,I16,306,2,2
+RR only,0.2,Per-record,I17,322,25,27
+RR only,0.2,Per-record,I18,618,249,366
+RR only,0.2,Per-record,I19,403,403,850
+RR only,0.2,Per-record,I20,519,47,111
+RR only,0.2,Per-record,I21,437,8,8
+RR only,0.2,Per-record,I22,609,94,185
+RR only,0.2,Per-record,I23,441,13,13
+RR only,0.2,Per-record,I24,514,6,6
+RR only,0.2,Per-record,I25,343,4,5
+RR only,0.2,Per-record,I26,302,3,4
+RR only,0.2,Per-record,I27,522,522,720
+RR only,0.2,Per-record,I28,344,4,4
+RR only,0.2,Per-record,I29,527,490,783
+RR only,0.2,Per-record,I30,491,489,756
+RR only,0.2,Per-record,I31,637,631,1365
+RR only,0.2,Per-record,I32,325,57,57
+RR only,0.2,Per-record,I33,367,0,1
+RR only,0.2,Per-record,I34,390,0,0
+RR only,0.2,Per-record,I35,735,329,458
+RR only,0.2,Per-record,I36,782,287,450
+RR only,0.2,Per-record,I37,493,446,452
+RR only,0.2,Per-record,I38,539,528,545
+RR only,0.2,Per-record,I39,355,312,313
+RR only,0.2,Per-record,I40,545,92,92
+RR only,0.2,Per-record,I41,327,1,1
+RR only,0.2,Per-record,I42,622,620,1554
+RR only,0.2,Per-record,I43,442,442,1120
+RR only,0.2,Per-record,I44,499,498,684
+RR only,0.2,Per-record,I45,386,386,491
+RR only,0.2,Per-record,I46,532,406,422
+RR only,0.2,Per-record,I47,391,92,93
+RR only,0.2,Per-record,I48,472,235,235
+RR only,0.2,Per-record,I49,430,26,27
+RR only,0.2,Per-record,I50,599,0,4
+RR only,0.2,Per-record,I51,556,554,803
+RR only,0.2,Per-record,I52,350,137,137
+RR only,0.2,Per-record,I53,454,454,1111
+RR only,0.2,Per-record,I54,516,12,22
+RR only,0.2,Per-record,I55,432,9,17
+RR only,0.2,Per-record,I56,341,5,7
+RR only,0.2,Per-record,I57,194,7,21
+RR only,0.2,Per-record,I58,465,12,12
+RR only,0.2,Per-record,I59,430,72,81
+RR only,0.2,Per-record,I60,495,0,0
+RR only,0.2,Per-record,I61,291,0,0
+RR only,0.2,Per-record,I62,453,320,795
+RR only,0.2,Per-record,I63,397,111,138
+RR only,0.2,Per-record,I64,383,21,23
+RR only,0.2,Per-record,I65,528,326,382
+RR only,0.2,Per-record,I66,464,172,200
+RR only,0.2,Per-record,I67,595,478,531
+RR only,0.2,Per-record,I68,532,161,161
+RR only,0.2,Per-record,I69,436,167,167
+RR only,0.2,Per-record,I70,334,0,0
+RR only,0.2,Per-record,I71,334,0,0
+RR only,0.2,Per-record,I72,453,377,386
+RR only,0.2,Per-record,I73,399,70,70
+RR only,0.2,Per-record,I74,482,236,274
+RR only,0.2,Per-record,I75,421,421,613
+RR only,0.2,Shared,I01,1155,328,344
+RR only,0.2,Shared,I02,477,229,229
+RR only,0.2,Shared,I03,338,123,125
+RR only,0.2,Shared,I04,300,90,121
+RR only,0.2,Shared,I05,171,139,247
+RR only,0.2,Shared,I06,81,7,9
+RR only,0.2,Shared,I07,105,1,1
+RR only,0.2,Shared,I08,406,339,351
+RR only,0.2,Shared,I09,469,39,41
+RR only,0.2,Shared,I10,1387,77,83
+RR only,0.2,Shared,I11,225,4,4
+RR only,0.2,Shared,I12,250,6,6
+RR only,0.2,Shared,I13,471,230,230
+RR only,0.2,Shared,I14,137,64,64
+RR only,0.2,Shared,I15,10,3,3
+RR only,0.2,Shared,I16,23,2,2
+RR only,0.2,Shared,I17,57,25,27
+RR only,0.2,Shared,I18,892,258,366
+RR only,0.2,Shared,I19,907,797,850
+RR only,0.2,Shared,I20,355,44,111
+RR only,0.2,Shared,I21,236,7,8
+RR only,0.2,Shared,I22,772,95,185
+RR only,0.2,Shared,I23,21,13,13
+RR only,0.2,Shared,I24,32,6,6
+RR only,0.2,Shared,I25,10,4,5
+RR only,0.2,Shared,I26,7,1,4
+RR only,0.2,Shared,I27,725,720,720
+RR only,0.2,Shared,I28,32,4,4
+RR only,0.2,Shared,I29,913,753,783
+RR only,0.2,Shared,I30,773,736,756
+RR only,0.2,Shared,I31,1612,1331,1365
+RR only,0.2,Shared,I32,92,57,57
+RR only,0.2,Shared,I33,601,0,1
+RR only,0.2,Shared,I34,539,0,0
+RR only,0.2,Shared,I35,2271,409,458
+RR only,0.2,Shared,I36,2606,404,450
+RR only,0.2,Shared,I37,459,445,452
+RR only,0.2,Shared,I38,547,531,545
+RR only,0.2,Shared,I39,313,312,313
+RR only,0.2,Shared,I40,348,92,92
+RR only,0.2,Shared,I41,157,1,1
+RR only,0.2,Shared,I42,1596,1547,1554
+RR only,0.2,Shared,I43,1119,1115,1120
+RR only,0.2,Shared,I44,680,672,684
+RR only,0.2,Shared,I45,486,486,491
+RR only,0.2,Shared,I46,407,402,422
+RR only,0.2,Shared,I47,291,92,93
+RR only,0.2,Shared,I48,386,235,235
+RR only,0.2,Shared,I49,321,26,27
+RR only,0.2,Shared,I50,637,0,4
+RR only,0.2,Shared,I51,1239,802,803
+RR only,0.2,Shared,I52,137,137,137
+RR only,0.2,Shared,I53,1125,1105,1111
+RR only,0.2,Shared,I54,535,13,22
+RR only,0.2,Shared,I55,19,7,17
+RR only,0.2,Shared,I56,47,5,7
+RR only,0.2,Shared,I57,230,7,21
+RR only,0.2,Shared,I58,14,11,12
+RR only,0.2,Shared,I59,102,65,81
+RR only,0.2,Shared,I60,84,0,0
+RR only,0.2,Shared,I61,1,0,0
+RR only,0.2,Shared,I62,94,56,795
+RR only,0.2,Shared,I63,102,84,138
+RR only,0.2,Shared,I64,31,19,23
+RR only,0.2,Shared,I65,663,341,382
+RR only,0.2,Shared,I66,335,172,200
+RR only,0.2,Shared,I67,852,509,531
+RR only,0.2,Shared,I68,213,161,161
+RR only,0.2,Shared,I69,192,167,167
+RR only,0.2,Shared,I70,128,0,0
+RR only,0.2,Shared,I71,136,0,0
+RR only,0.2,Shared,I72,478,380,386
+RR only,0.2,Shared,I73,112,70,70
+RR only,0.2,Shared,I74,183,169,274
+RR only,0.2,Shared,I75,573,573,613
+RR only,0.2,Minimum coverage + shared,I01,1111,328,344
+RR only,0.2,Minimum coverage + shared,I02,450,229,229
+RR only,0.2,Minimum coverage + shared,I03,330,123,125
+RR only,0.2,Minimum coverage + shared,I04,292,89,121
+RR only,0.2,Minimum coverage + shared,I05,165,134,247
+RR only,0.2,Minimum coverage + shared,I06,249,7,9
+RR only,0.2,Minimum coverage + shared,I07,271,1,1
+RR only,0.2,Minimum coverage + shared,I08,403,336,351
+RR only,0.2,Minimum coverage + shared,I09,307,39,41
+RR only,0.2,Minimum coverage + shared,I10,462,76,83
+RR only,0.2,Minimum coverage + shared,I11,222,4,4
+RR only,0.2,Minimum coverage + shared,I12,281,6,6
+RR only,0.2,Minimum coverage + shared,I13,465,230,230
+RR only,0.2,Minimum coverage + shared,I14,187,64,64
+RR only,0.2,Minimum coverage + shared,I15,264,3,3
+RR only,0.2,Minimum coverage + shared,I16,153,2,2
+RR only,0.2,Minimum coverage + shared,I17,161,25,27
+RR only,0.2,Minimum coverage + shared,I18,577,249,366
+RR only,0.2,Minimum coverage + shared,I19,904,796,850
+RR only,0.2,Minimum coverage + shared,I20,333,44,111
+RR only,0.2,Minimum coverage + shared,I21,235,7,8
+RR only,0.2,Minimum coverage + shared,I22,562,92,185
+RR only,0.2,Minimum coverage + shared,I23,221,13,13
+RR only,0.2,Minimum coverage + shared,I24,257,6,6
+RR only,0.2,Minimum coverage + shared,I25,172,4,5
+RR only,0.2,Minimum coverage + shared,I26,151,3,4
+RR only,0.2,Minimum coverage + shared,I27,724,720,720
+RR only,0.2,Minimum coverage + shared,I28,172,4,4
+RR only,0.2,Minimum coverage + shared,I29,885,751,783
+RR only,0.2,Minimum coverage + shared,I30,763,732,756
+RR only,0.2,Minimum coverage + shared,I31,1531,1317,1365
+RR only,0.2,Minimum coverage + shared,I32,163,57,57
+RR only,0.2,Minimum coverage + shared,I33,599,0,1
+RR only,0.2,Minimum coverage + shared,I34,539,0,0
+RR only,0.2,Minimum coverage + shared,I35,1552,393,458
+RR only,0.2,Minimum coverage + shared,I36,2296,394,450
+RR only,0.2,Minimum coverage + shared,I37,451,443,452
+RR only,0.2,Minimum coverage + shared,I38,535,527,545
+RR only,0.2,Minimum coverage + shared,I39,313,312,313
+RR only,0.2,Minimum coverage + shared,I40,308,92,92
+RR only,0.2,Minimum coverage + shared,I41,164,1,1
+RR only,0.2,Minimum coverage + shared,I42,1566,1540,1554
+RR only,0.2,Minimum coverage + shared,I43,1119,1115,1120
+RR only,0.2,Minimum coverage + shared,I44,679,671,684
+RR only,0.2,Minimum coverage + shared,I45,486,486,491
+RR only,0.2,Minimum coverage + shared,I46,402,397,422
+RR only,0.2,Minimum coverage + shared,I47,267,92,93
+RR only,0.2,Minimum coverage + shared,I48,355,235,235
+RR only,0.2,Minimum coverage + shared,I49,276,26,27
+RR only,0.2,Minimum coverage + shared,I50,477,0,4
+RR only,0.2,Minimum coverage + shared,I51,1176,800,803
+RR only,0.2,Minimum coverage + shared,I52,175,137,137
+RR only,0.2,Minimum coverage + shared,I53,1125,1105,1111
+RR only,0.2,Minimum coverage + shared,I54,523,13,22
+RR only,0.2,Minimum coverage + shared,I55,216,9,17
+RR only,0.2,Minimum coverage + shared,I56,171,5,7
+RR only,0.2,Minimum coverage + shared,I57,171,7,21
+RR only,0.2,Minimum coverage + shared,I58,233,11,12
+RR only,0.2,Minimum coverage + shared,I59,215,72,81
+RR only,0.2,Minimum coverage + shared,I60,248,0,0
+RR only,0.2,Minimum coverage + shared,I61,146,0,0
+RR only,0.2,Minimum coverage + shared,I62,227,142,795
+RR only,0.2,Minimum coverage + shared,I63,199,106,138
+RR only,0.2,Minimum coverage + shared,I64,192,20,23
+RR only,0.2,Minimum coverage + shared,I65,611,334,382
+RR only,0.2,Minimum coverage + shared,I66,324,172,200
+RR only,0.2,Minimum coverage + shared,I67,782,497,531
+RR only,0.2,Minimum coverage + shared,I68,266,161,161
+RR only,0.2,Minimum coverage + shared,I69,218,167,167
+RR only,0.2,Minimum coverage + shared,I70,167,0,0
+RR only,0.2,Minimum coverage + shared,I71,167,0,0
+RR only,0.2,Minimum coverage + shared,I72,460,378,386
+RR only,0.2,Minimum coverage + shared,I73,200,70,70
+RR only,0.2,Minimum coverage + shared,I74,241,200,274
+RR only,0.2,Minimum coverage + shared,I75,570,570,613
+Original statistics,0.05,Per-record,I01,149,21,344
+Original statistics,0.05,Per-record,I02,135,16,229
+Original statistics,0.05,Per-record,I03,127,54,125
+Original statistics,0.05,Per-record,I04,124,44,121
+Original statistics,0.05,Per-record,I05,79,76,247
+Original statistics,0.05,Per-record,I06,125,7,9
+Original statistics,0.05,Per-record,I07,136,1,1
+Original statistics,0.05,Per-record,I08,107,106,351
+Original statistics,0.05,Per-record,I09,150,40,41
+Original statistics,0.05,Per-record,I10,182,80,83
+Original statistics,0.05,Per-record,I11,106,4,4
+Original statistics,0.05,Per-record,I12,141,6,6
+Original statistics,0.05,Per-record,I13,102,102,230
+Original statistics,0.05,Per-record,I14,94,64,64
+Original statistics,0.05,Per-record,I15,132,3,3
+Original statistics,0.05,Per-record,I16,77,1,2
+Original statistics,0.05,Per-record,I17,81,4,27
+Original statistics,0.05,Per-record,I18,155,125,366
+Original statistics,0.05,Per-record,I19,101,73,850
+Original statistics,0.05,Per-record,I20,130,52,111
+Original statistics,0.05,Per-record,I21,110,8,8
+Original statistics,0.05,Per-record,I22,153,99,185
+Original statistics,0.05,Per-record,I23,111,13,13
+Original statistics,0.05,Per-record,I24,129,5,6
+Original statistics,0.05,Per-record,I25,86,3,5
+Original statistics,0.05,Per-record,I26,76,3,4
+Original statistics,0.05,Per-record,I27,131,127,720
+Original statistics,0.05,Per-record,I28,86,4,4
+Original statistics,0.05,Per-record,I29,132,121,783
+Original statistics,0.05,Per-record,I30,123,122,756
+Original statistics,0.05,Per-record,I31,160,80,1365
+Original statistics,0.05,Per-record,I32,82,57,57
+Original statistics,0.05,Per-record,I33,92,0,1
+Original statistics,0.05,Per-record,I34,98,0,0
+Original statistics,0.05,Per-record,I35,184,184,458
+Original statistics,0.05,Per-record,I36,196,191,450
+Original statistics,0.05,Per-record,I37,124,123,452
+Original statistics,0.05,Per-record,I38,135,133,545
+Original statistics,0.05,Per-record,I39,89,89,313
+Original statistics,0.05,Per-record,I40,137,90,92
+Original statistics,0.05,Per-record,I41,82,0,1
+Original statistics,0.05,Per-record,I42,156,156,1554
+Original statistics,0.05,Per-record,I43,111,111,1120
+Original statistics,0.05,Per-record,I44,125,125,684
+Original statistics,0.05,Per-record,I45,97,97,491
+Original statistics,0.05,Per-record,I46,133,128,422
+Original statistics,0.05,Per-record,I47,98,83,93
+Original statistics,0.05,Per-record,I48,118,118,235
+Original statistics,0.05,Per-record,I49,108,26,27
+Original statistics,0.05,Per-record,I50,150,0,4
+Original statistics,0.05,Per-record,I51,139,139,803
+Original statistics,0.05,Per-record,I52,88,88,137
+Original statistics,0.05,Per-record,I53,114,113,1111
+Original statistics,0.05,Per-record,I54,129,11,22
+Original statistics,0.05,Per-record,I55,108,7,17
+Original statistics,0.05,Per-record,I56,86,5,7
+Original statistics,0.05,Per-record,I57,49,8,21
+Original statistics,0.05,Per-record,I58,117,12,12
+Original statistics,0.05,Per-record,I59,108,65,81
+Original statistics,0.05,Per-record,I60,124,0,0
+Original statistics,0.05,Per-record,I61,73,0,0
+Original statistics,0.05,Per-record,I62,114,114,795
+Original statistics,0.05,Per-record,I63,100,99,138
+Original statistics,0.05,Per-record,I64,96,21,23
+Original statistics,0.05,Per-record,I65,132,130,382
+Original statistics,0.05,Per-record,I66,116,115,200
+Original statistics,0.05,Per-record,I67,149,148,531
+Original statistics,0.05,Per-record,I68,133,126,161
+Original statistics,0.05,Per-record,I69,109,104,167
+Original statistics,0.05,Per-record,I70,84,0,0
+Original statistics,0.05,Per-record,I71,84,0,0
+Original statistics,0.05,Per-record,I72,114,114,386
+Original statistics,0.05,Per-record,I73,100,5,70
+Original statistics,0.05,Per-record,I74,121,121,274
+Original statistics,0.05,Per-record,I75,106,106,613
+Original statistics,0.05,Shared,I01,9,1,344
+Original statistics,0.05,Shared,I02,14,0,229
+Original statistics,0.05,Shared,I03,0,0,125
+Original statistics,0.05,Shared,I04,0,0,121
+Original statistics,0.05,Shared,I05,0,0,247
+Original statistics,0.05,Shared,I06,2,1,9
+Original statistics,0.05,Shared,I07,1,0,1
+Original statistics,0.05,Shared,I08,58,57,351
+Original statistics,0.05,Shared,I09,1,0,41
+Original statistics,0.05,Shared,I10,21,10,83
+Original statistics,0.05,Shared,I11,0,0,4
+Original statistics,0.05,Shared,I12,0,0,6
+Original statistics,0.05,Shared,I13,0,0,230
+Original statistics,0.05,Shared,I14,0,0,64
+Original statistics,0.05,Shared,I15,2,0,3
+Original statistics,0.05,Shared,I16,0,0,2
+Original statistics,0.05,Shared,I17,0,0,27
+Original statistics,0.05,Shared,I18,106,81,366
+Original statistics,0.05,Shared,I19,2,0,850
+Original statistics,0.05,Shared,I20,0,0,111
+Original statistics,0.05,Shared,I21,0,0,8
+Original statistics,0.05,Shared,I22,0,0,185
+Original statistics,0.05,Shared,I23,1,1,13
+Original statistics,0.05,Shared,I24,1,0,6
+Original statistics,0.05,Shared,I25,0,0,5
+Original statistics,0.05,Shared,I26,0,0,4
+Original statistics,0.05,Shared,I27,619,615,720
+Original statistics,0.05,Shared,I28,11,3,4
+Original statistics,0.05,Shared,I29,4,2,783
+Original statistics,0.05,Shared,I30,0,0,756
+Original statistics,0.05,Shared,I31,95,45,1365
+Original statistics,0.05,Shared,I32,0,0,57
+Original statistics,0.05,Shared,I33,0,0,1
+Original statistics,0.05,Shared,I34,0,0,0
+Original statistics,0.05,Shared,I35,317,317,458
+Original statistics,0.05,Shared,I36,337,328,450
+Original statistics,0.05,Shared,I37,275,274,452
+Original statistics,0.05,Shared,I38,31,31,545
+Original statistics,0.05,Shared,I39,9,9,313
+Original statistics,0.05,Shared,I40,81,79,92
+Original statistics,0.05,Shared,I41,0,0,1
+Original statistics,0.05,Shared,I42,1345,1345,1554
+Original statistics,0.05,Shared,I43,1026,1026,1120
+Original statistics,0.05,Shared,I44,156,156,684
+Original statistics,0.05,Shared,I45,0,0,491
+Original statistics,0.05,Shared,I46,95,90,422
+Original statistics,0.05,Shared,I47,4,3,93
+Original statistics,0.05,Shared,I48,21,21,235
+Original statistics,0.05,Shared,I49,8,8,27
+Original statistics,0.05,Shared,I50,1,0,4
+Original statistics,0.05,Shared,I51,804,803,803
+Original statistics,0.05,Shared,I52,137,137,137
+Original statistics,0.05,Shared,I53,1031,1029,1111
+Original statistics,0.05,Shared,I54,1,1,22
+Original statistics,0.05,Shared,I55,5,4,17
+Original statistics,0.05,Shared,I56,3,2,7
+Original statistics,0.05,Shared,I57,11,8,21
+Original statistics,0.05,Shared,I58,10,8,12
+Original statistics,0.05,Shared,I59,4,0,81
+Original statistics,0.05,Shared,I60,1,0,0
+Original statistics,0.05,Shared,I61,0,0,0
+Original statistics,0.05,Shared,I62,96,96,795
+Original statistics,0.05,Shared,I63,19,19,138
+Original statistics,0.05,Shared,I64,1,1,23
+Original statistics,0.05,Shared,I65,40,39,382
+Original statistics,0.05,Shared,I66,3,2,200
+Original statistics,0.05,Shared,I67,62,62,531
+Original statistics,0.05,Shared,I68,52,45,161
+Original statistics,0.05,Shared,I69,5,1,167
+Original statistics,0.05,Shared,I70,1,0,0
+Original statistics,0.05,Shared,I71,0,0,0
+Original statistics,0.05,Shared,I72,514,247,386
+Original statistics,0.05,Shared,I73,415,7,70
+Original statistics,0.05,Shared,I74,258,257,274
+Original statistics,0.05,Shared,I75,612,612,613
+Original statistics,0.05,Minimum coverage + shared,I01,75,9,344
+Original statistics,0.05,Minimum coverage + shared,I02,68,6,229
+Original statistics,0.05,Minimum coverage + shared,I03,64,40,125
+Original statistics,0.05,Minimum coverage + shared,I04,62,28,121
+Original statistics,0.05,Minimum coverage + shared,I05,40,39,247
+Original statistics,0.05,Minimum coverage + shared,I06,63,7,9
+Original statistics,0.05,Minimum coverage + shared,I07,68,1,1
+Original statistics,0.05,Minimum coverage + shared,I08,54,53,351
+Original statistics,0.05,Minimum coverage + shared,I09,75,39,41
+Original statistics,0.05,Minimum coverage + shared,I10,91,57,83
+Original statistics,0.05,Minimum coverage + shared,I11,53,4,4
+Original statistics,0.05,Minimum coverage + shared,I12,71,6,6
+Original statistics,0.05,Minimum coverage + shared,I13,51,51,230
+Original statistics,0.05,Minimum coverage + shared,I14,47,47,64
+Original statistics,0.05,Minimum coverage + shared,I15,66,3,3
+Original statistics,0.05,Minimum coverage + shared,I16,39,1,2
+Original statistics,0.05,Minimum coverage + shared,I17,41,3,27
+Original statistics,0.05,Minimum coverage + shared,I18,78,57,366
+Original statistics,0.05,Minimum coverage + shared,I19,51,34,850
+Original statistics,0.05,Minimum coverage + shared,I20,65,51,111
+Original statistics,0.05,Minimum coverage + shared,I21,55,8,8
+Original statistics,0.05,Minimum coverage + shared,I22,77,77,185
+Original statistics,0.05,Minimum coverage + shared,I23,56,13,13
+Original statistics,0.05,Minimum coverage + shared,I24,65,5,6
+Original statistics,0.05,Minimum coverage + shared,I25,43,0,5
+Original statistics,0.05,Minimum coverage + shared,I26,38,2,4
+Original statistics,0.05,Minimum coverage + shared,I27,262,258,720
+Original statistics,0.05,Minimum coverage + shared,I28,43,4,4
+Original statistics,0.05,Minimum coverage + shared,I29,66,59,783
+Original statistics,0.05,Minimum coverage + shared,I30,62,61,756
+Original statistics,0.05,Minimum coverage + shared,I31,80,34,1365
+Original statistics,0.05,Minimum coverage + shared,I32,41,37,57
+Original statistics,0.05,Minimum coverage + shared,I33,46,0,1
+Original statistics,0.05,Minimum coverage + shared,I34,49,0,0
+Original statistics,0.05,Minimum coverage + shared,I35,282,282,458
+Original statistics,0.05,Minimum coverage + shared,I36,292,285,450
+Original statistics,0.05,Minimum coverage + shared,I37,77,76,452
+Original statistics,0.05,Minimum coverage + shared,I38,68,66,545
+Original statistics,0.05,Minimum coverage + shared,I39,45,45,313
+Original statistics,0.05,Minimum coverage + shared,I40,69,67,92
+Original statistics,0.05,Minimum coverage + shared,I41,41,0,1
+Original statistics,0.05,Minimum coverage + shared,I42,1027,1027,1554
+Original statistics,0.05,Minimum coverage + shared,I43,561,561,1120
+Original statistics,0.05,Minimum coverage + shared,I44,63,63,684
+Original statistics,0.05,Minimum coverage + shared,I45,49,49,491
+Original statistics,0.05,Minimum coverage + shared,I46,67,63,422
+Original statistics,0.05,Minimum coverage + shared,I47,49,42,93
+Original statistics,0.05,Minimum coverage + shared,I48,59,59,235
+Original statistics,0.05,Minimum coverage + shared,I49,54,26,27
+Original statistics,0.05,Minimum coverage + shared,I50,75,0,4
+Original statistics,0.05,Minimum coverage + shared,I51,789,789,803
+Original statistics,0.05,Minimum coverage + shared,I52,137,137,137
+Original statistics,0.05,Minimum coverage + shared,I53,626,624,1111
+Original statistics,0.05,Minimum coverage + shared,I54,65,11,22
+Original statistics,0.05,Minimum coverage + shared,I55,54,7,17
+Original statistics,0.05,Minimum coverage + shared,I56,43,5,7
+Original statistics,0.05,Minimum coverage + shared,I57,25,8,21
+Original statistics,0.05,Minimum coverage + shared,I58,59,12,12
+Original statistics,0.05,Minimum coverage + shared,I59,54,35,81
+Original statistics,0.05,Minimum coverage + shared,I60,62,0,0
+Original statistics,0.05,Minimum coverage + shared,I61,37,0,0
+Original statistics,0.05,Minimum coverage + shared,I62,57,57,795
+Original statistics,0.05,Minimum coverage + shared,I63,50,50,138
+Original statistics,0.05,Minimum coverage + shared,I64,48,21,23
+Original statistics,0.05,Minimum coverage + shared,I65,66,65,382
+Original statistics,0.05,Minimum coverage + shared,I66,58,57,200
+Original statistics,0.05,Minimum coverage + shared,I67,75,75,531
+Original statistics,0.05,Minimum coverage + shared,I68,67,60,161
+Original statistics,0.05,Minimum coverage + shared,I69,55,50,167
+Original statistics,0.05,Minimum coverage + shared,I70,42,0,0
+Original statistics,0.05,Minimum coverage + shared,I71,42,0,0
+Original statistics,0.05,Minimum coverage + shared,I72,263,243,386
+Original statistics,0.05,Minimum coverage + shared,I73,50,4,70
+Original statistics,0.05,Minimum coverage + shared,I74,221,221,274
+Original statistics,0.05,Minimum coverage + shared,I75,610,610,613
+Original statistics,0.1,Per-record,I01,297,49,344
+Original statistics,0.1,Per-record,I02,269,40,229
+Original statistics,0.1,Per-record,I03,254,65,125
+Original statistics,0.1,Per-record,I04,248,60,121
+Original statistics,0.1,Per-record,I05,157,144,247
+Original statistics,0.1,Per-record,I06,249,7,9
+Original statistics,0.1,Per-record,I07,271,1,1
+Original statistics,0.1,Per-record,I08,214,210,351
+Original statistics,0.1,Per-record,I09,300,40,41
+Original statistics,0.1,Per-record,I10,363,83,83
+Original statistics,0.1,Per-record,I11,211,4,4
+Original statistics,0.1,Per-record,I12,281,6,6
+Original statistics,0.1,Per-record,I13,203,203,230
+Original statistics,0.1,Per-record,I14,187,64,64
+Original statistics,0.1,Per-record,I15,264,3,3
+Original statistics,0.1,Per-record,I16,153,1,2
+Original statistics,0.1,Per-record,I17,161,4,27
+Original statistics,0.1,Per-record,I18,309,256,366
+Original statistics,0.1,Per-record,I19,202,160,850
+Original statistics,0.1,Per-record,I20,260,52,111
+Original statistics,0.1,Per-record,I21,219,8,8
+Original statistics,0.1,Per-record,I22,305,102,185
+Original statistics,0.1,Per-record,I23,221,13,13
+Original statistics,0.1,Per-record,I24,257,5,6
+Original statistics,0.1,Per-record,I25,172,4,5
+Original statistics,0.1,Per-record,I26,151,3,4
+Original statistics,0.1,Per-record,I27,261,257,720
+Original statistics,0.1,Per-record,I28,172,4,4
+Original statistics,0.1,Per-record,I29,264,241,783
+Original statistics,0.1,Per-record,I30,246,240,756
+Original statistics,0.1,Per-record,I31,319,171,1365
+Original statistics,0.1,Per-record,I32,163,57,57
+Original statistics,0.1,Per-record,I33,184,0,1
+Original statistics,0.1,Per-record,I34,195,0,0
+Original statistics,0.1,Per-record,I35,368,364,458
+Original statistics,0.1,Per-record,I36,391,369,450
+Original statistics,0.1,Per-record,I37,247,246,452
+Original statistics,0.1,Per-record,I38,270,268,545
+Original statistics,0.1,Per-record,I39,178,178,313
+Original statistics,0.1,Per-record,I40,273,90,92
+Original statistics,0.1,Per-record,I41,164,0,1
+Original statistics,0.1,Per-record,I42,311,311,1554
+Original statistics,0.1,Per-record,I43,221,221,1120
+Original statistics,0.1,Per-record,I44,250,250,684
+Original statistics,0.1,Per-record,I45,193,193,491
+Original statistics,0.1,Per-record,I46,266,260,422
+Original statistics,0.1,Per-record,I47,196,93,93
+Original statistics,0.1,Per-record,I48,236,235,235
+Original statistics,0.1,Per-record,I49,215,26,27
+Original statistics,0.1,Per-record,I50,300,0,4
+Original statistics,0.1,Per-record,I51,278,278,803
+Original statistics,0.1,Per-record,I52,175,137,137
+Original statistics,0.1,Per-record,I53,227,226,1111
+Original statistics,0.1,Per-record,I54,258,12,22
+Original statistics,0.1,Per-record,I55,216,7,17
+Original statistics,0.1,Per-record,I56,171,5,7
+Original statistics,0.1,Per-record,I57,97,8,21
+Original statistics,0.1,Per-record,I58,233,12,12
+Original statistics,0.1,Per-record,I59,215,72,81
+Original statistics,0.1,Per-record,I60,248,0,0
+Original statistics,0.1,Per-record,I61,146,0,0
+Original statistics,0.1,Per-record,I62,227,226,795
+Original statistics,0.1,Per-record,I63,199,121,138
+Original statistics,0.1,Per-record,I64,192,21,23
+Original statistics,0.1,Per-record,I65,264,262,382
+Original statistics,0.1,Per-record,I66,232,168,200
+Original statistics,0.1,Per-record,I67,298,297,531
+Original statistics,0.1,Per-record,I68,266,159,161
+Original statistics,0.1,Per-record,I69,218,165,167
+Original statistics,0.1,Per-record,I70,167,0,0
+Original statistics,0.1,Per-record,I71,167,0,0
+Original statistics,0.1,Per-record,I72,227,227,386
+Original statistics,0.1,Per-record,I73,200,5,70
+Original statistics,0.1,Per-record,I74,241,241,274
+Original statistics,0.1,Per-record,I75,211,211,613
+Original statistics,0.1,Shared,I01,160,21,344
+Original statistics,0.1,Shared,I02,31,4,229
+Original statistics,0.1,Shared,I03,1,1,125
+Original statistics,0.1,Shared,I04,8,7,121
+Original statistics,0.1,Shared,I05,66,64,247
+Original statistics,0.1,Shared,I06,10,6,9
+Original statistics,0.1,Shared,I07,4,1,1
+Original statistics,0.1,Shared,I08,211,208,351
+Original statistics,0.1,Shared,I09,39,31,41
+Original statistics,0.1,Shared,I10,129,74,83
+Original statistics,0.1,Shared,I11,0,0,4
+Original statistics,0.1,Shared,I12,7,6,6
+Original statistics,0.1,Shared,I13,230,230,230
+Original statistics,0.1,Shared,I14,61,61,64
+Original statistics,0.1,Shared,I15,4,0,3
+Original statistics,0.1,Shared,I16,3,1,2
+Original statistics,0.1,Shared,I17,1,0,27
+Original statistics,0.1,Shared,I18,457,351,366
+Original statistics,0.1,Shared,I19,67,46,850
+Original statistics,0.1,Shared,I20,21,21,111
+Original statistics,0.1,Shared,I21,2,2,8
+Original statistics,0.1,Shared,I22,36,36,185
+Original statistics,0.1,Shared,I23,3,3,13
+Original statistics,0.1,Shared,I24,4,0,6
+Original statistics,0.1,Shared,I25,6,0,5
+Original statistics,0.1,Shared,I26,2,0,4
+Original statistics,0.1,Shared,I27,732,720,720
+Original statistics,0.1,Shared,I28,12,4,4
+Original statistics,0.1,Shared,I29,45,41,783
+Original statistics,0.1,Shared,I30,18,17,756
+Original statistics,0.1,Shared,I31,572,339,1365
+Original statistics,0.1,Shared,I32,0,0,57
+Original statistics,0.1,Shared,I33,0,0,1
+Original statistics,0.1,Shared,I34,0,0,0
+Original statistics,0.1,Shared,I35,369,365,458
+Original statistics,0.1,Shared,I36,408,380,450
+Original statistics,0.1,Shared,I37,452,450,452
+Original statistics,0.1,Shared,I38,356,353,545
+Original statistics,0.1,Shared,I39,293,292,313
+Original statistics,0.1,Shared,I40,109,90,92
+Original statistics,0.1,Shared,I41,1,0,1
+Original statistics,0.1,Shared,I42,1550,1547,1554
+Original statistics,0.1,Shared,I43,1099,1099,1120
+Original statistics,0.1,Shared,I44,680,680,684
+Original statistics,0.1,Shared,I45,488,488,491
+Original statistics,0.1,Shared,I46,418,410,422
+Original statistics,0.1,Shared,I47,115,92,93
+Original statistics,0.1,Shared,I48,234,234,235
+Original statistics,0.1,Shared,I49,26,26,27
+Original statistics,0.1,Shared,I50,7,0,4
+Original statistics,0.1,Shared,I51,804,803,803
+Original statistics,0.1,Shared,I52,137,137,137
+Original statistics,0.1,Shared,I53,1114,1107,1111
+Original statistics,0.1,Shared,I54,30,7,22
+Original statistics,0.1,Shared,I55,19,7,17
+Original statistics,0.1,Shared,I56,8,4,7
+Original statistics,0.1,Shared,I57,14,8,21
+Original statistics,0.1,Shared,I58,20,12,12
+Original statistics,0.1,Shared,I59,15,6,81
+Original statistics,0.1,Shared,I60,33,0,0
+Original statistics,0.1,Shared,I61,0,0,0
+Original statistics,0.1,Shared,I62,429,424,795
+Original statistics,0.1,Shared,I63,67,67,138
+Original statistics,0.1,Shared,I64,15,15,23
+Original statistics,0.1,Shared,I65,316,310,382
+Original statistics,0.1,Shared,I66,136,135,200
+Original statistics,0.1,Shared,I67,512,506,531
+Original statistics,0.1,Shared,I68,179,157,161
+Original statistics,0.1,Shared,I69,170,164,167
+Original statistics,0.1,Shared,I70,3,0,0
+Original statistics,0.1,Shared,I71,0,0,0
+Original statistics,0.1,Shared,I72,1003,263,386
+Original statistics,0.1,Shared,I73,1949,30,70
+Original statistics,0.1,Shared,I74,298,274,274
+Original statistics,0.1,Shared,I75,616,613,613
+Original statistics,0.1,Minimum coverage + shared,I01,149,21,344
+Original statistics,0.1,Minimum coverage + shared,I02,135,16,229
+Original statistics,0.1,Minimum coverage + shared,I03,127,54,125
+Original statistics,0.1,Minimum coverage + shared,I04,124,44,121
+Original statistics,0.1,Minimum coverage + shared,I05,79,76,247
+Original statistics,0.1,Minimum coverage + shared,I06,125,7,9
+Original statistics,0.1,Minimum coverage + shared,I07,136,1,1
+Original statistics,0.1,Minimum coverage + shared,I08,112,111,351
+Original statistics,0.1,Minimum coverage + shared,I09,150,40,41
+Original statistics,0.1,Minimum coverage + shared,I10,182,80,83
+Original statistics,0.1,Minimum coverage + shared,I11,106,4,4
+Original statistics,0.1,Minimum coverage + shared,I12,141,6,6
+Original statistics,0.1,Minimum coverage + shared,I13,102,102,230
+Original statistics,0.1,Minimum coverage + shared,I14,94,64,64
+Original statistics,0.1,Minimum coverage + shared,I15,132,3,3
+Original statistics,0.1,Minimum coverage + shared,I16,77,1,2
+Original statistics,0.1,Minimum coverage + shared,I17,81,4,27
+Original statistics,0.1,Minimum coverage + shared,I18,236,199,366
+Original statistics,0.1,Minimum coverage + shared,I19,101,73,850
+Original statistics,0.1,Minimum coverage + shared,I20,130,52,111
+Original statistics,0.1,Minimum coverage + shared,I21,110,8,8
+Original statistics,0.1,Minimum coverage + shared,I22,153,99,185
+Original statistics,0.1,Minimum coverage + shared,I23,111,13,13
+Original statistics,0.1,Minimum coverage + shared,I24,129,5,6
+Original statistics,0.1,Minimum coverage + shared,I25,86,3,5
+Original statistics,0.1,Minimum coverage + shared,I26,76,3,4
+Original statistics,0.1,Minimum coverage + shared,I27,720,714,720
+Original statistics,0.1,Minimum coverage + shared,I28,86,4,4
+Original statistics,0.1,Minimum coverage + shared,I29,132,121,783
+Original statistics,0.1,Minimum coverage + shared,I30,123,122,756
+Original statistics,0.1,Minimum coverage + shared,I31,175,91,1365
+Original statistics,0.1,Minimum coverage + shared,I32,82,57,57
+Original statistics,0.1,Minimum coverage + shared,I33,92,0,1
+Original statistics,0.1,Minimum coverage + shared,I34,98,0,0
+Original statistics,0.1,Minimum coverage + shared,I35,335,334,458
+Original statistics,0.1,Minimum coverage + shared,I36,363,351,450
+Original statistics,0.1,Minimum coverage + shared,I37,444,442,452
+Original statistics,0.1,Minimum coverage + shared,I38,135,133,545
+Original statistics,0.1,Minimum coverage + shared,I39,89,89,313
+Original statistics,0.1,Minimum coverage + shared,I40,137,90,92
+Original statistics,0.1,Minimum coverage + shared,I41,82,0,1
+Original statistics,0.1,Minimum coverage + shared,I42,1496,1496,1554
+Original statistics,0.1,Minimum coverage + shared,I43,1076,1076,1120
+Original statistics,0.1,Minimum coverage + shared,I44,532,532,684
+Original statistics,0.1,Minimum coverage + shared,I45,97,97,491
+Original statistics,0.1,Minimum coverage + shared,I46,225,219,422
+Original statistics,0.1,Minimum coverage + shared,I47,98,83,93
+Original statistics,0.1,Minimum coverage + shared,I48,144,144,235
+Original statistics,0.1,Minimum coverage + shared,I49,108,26,27
+Original statistics,0.1,Minimum coverage + shared,I50,150,0,4
+Original statistics,0.1,Minimum coverage + shared,I51,804,803,803
+Original statistics,0.1,Minimum coverage + shared,I52,137,137,137
+Original statistics,0.1,Minimum coverage + shared,I53,1105,1102,1111
+Original statistics,0.1,Minimum coverage + shared,I54,129,11,22
+Original statistics,0.1,Minimum coverage + shared,I55,108,7,17
+Original statistics,0.1,Minimum coverage + shared,I56,86,5,7
+Original statistics,0.1,Minimum coverage + shared,I57,49,8,21
+Original statistics,0.1,Minimum coverage + shared,I58,117,12,12
+Original statistics,0.1,Minimum coverage + shared,I59,108,65,81
+Original statistics,0.1,Minimum coverage + shared,I60,124,0,0
+Original statistics,0.1,Minimum coverage + shared,I61,73,0,0
+Original statistics,0.1,Minimum coverage + shared,I62,226,225,795
+Original statistics,0.1,Minimum coverage + shared,I63,100,99,138
+Original statistics,0.1,Minimum coverage + shared,I64,96,21,23
+Original statistics,0.1,Minimum coverage + shared,I65,139,137,382
+Original statistics,0.1,Minimum coverage + shared,I66,116,115,200
+Original statistics,0.1,Minimum coverage + shared,I67,233,232,531
+Original statistics,0.1,Minimum coverage + shared,I68,133,126,161
+Original statistics,0.1,Minimum coverage + shared,I69,109,104,167
+Original statistics,0.1,Minimum coverage + shared,I70,84,0,0
+Original statistics,0.1,Minimum coverage + shared,I71,84,0,0
+Original statistics,0.1,Minimum coverage + shared,I72,851,255,386
+Original statistics,0.1,Minimum coverage + shared,I73,1328,16,70
+Original statistics,0.1,Minimum coverage + shared,I74,279,270,274
+Original statistics,0.1,Minimum coverage + shared,I75,613,613,613
+Original statistics,0.2,Per-record,I01,594,97,344
+Original statistics,0.2,Per-record,I02,537,115,229
+Original statistics,0.2,Per-record,I03,507,83,125
+Original statistics,0.2,Per-record,I04,496,79,121
+Original statistics,0.2,Per-record,I05,313,224,247
+Original statistics,0.2,Per-record,I06,498,7,9
+Original statistics,0.2,Per-record,I07,541,1,1
+Original statistics,0.2,Per-record,I08,428,341,351
+Original statistics,0.2,Per-record,I09,600,40,41
+Original statistics,0.2,Per-record,I10,726,83,83
+Original statistics,0.2,Per-record,I11,421,4,4
+Original statistics,0.2,Per-record,I12,562,6,6
+Original statistics,0.2,Per-record,I13,405,230,230
+Original statistics,0.2,Per-record,I14,374,64,64
+Original statistics,0.2,Per-record,I15,527,3,3
+Original statistics,0.2,Per-record,I16,306,1,2
+Original statistics,0.2,Per-record,I17,322,9,27
+Original statistics,0.2,Per-record,I18,618,363,366
+Original statistics,0.2,Per-record,I19,403,337,850
+Original statistics,0.2,Per-record,I20,519,52,111
+Original statistics,0.2,Per-record,I21,437,8,8
+Original statistics,0.2,Per-record,I22,609,102,185
+Original statistics,0.2,Per-record,I23,441,13,13
+Original statistics,0.2,Per-record,I24,514,5,6
+Original statistics,0.2,Per-record,I25,343,4,5
+Original statistics,0.2,Per-record,I26,302,3,4
+Original statistics,0.2,Per-record,I27,522,518,720
+Original statistics,0.2,Per-record,I28,344,4,4
+Original statistics,0.2,Per-record,I29,527,433,783
+Original statistics,0.2,Per-record,I30,491,445,756
+Original statistics,0.2,Per-record,I31,637,382,1365
+Original statistics,0.2,Per-record,I32,325,57,57
+Original statistics,0.2,Per-record,I33,367,0,1
+Original statistics,0.2,Per-record,I34,390,0,0
+Original statistics,0.2,Per-record,I35,735,446,458
+Original statistics,0.2,Per-record,I36,782,436,450
+Original statistics,0.2,Per-record,I37,493,451,452
+Original statistics,0.2,Per-record,I38,539,485,545
+Original statistics,0.2,Per-record,I39,355,312,313
+Original statistics,0.2,Per-record,I40,545,92,92
+Original statistics,0.2,Per-record,I41,327,0,1
+Original statistics,0.2,Per-record,I42,622,622,1554
+Original statistics,0.2,Per-record,I43,442,442,1120
+Original statistics,0.2,Per-record,I44,499,499,684
+Original statistics,0.2,Per-record,I45,386,386,491
+Original statistics,0.2,Per-record,I46,532,421,422
+Original statistics,0.2,Per-record,I47,391,93,93
+Original statistics,0.2,Per-record,I48,472,235,235
+Original statistics,0.2,Per-record,I49,430,26,27
+Original statistics,0.2,Per-record,I50,599,0,4
+Original statistics,0.2,Per-record,I51,556,556,803
+Original statistics,0.2,Per-record,I52,350,137,137
+Original statistics,0.2,Per-record,I53,454,453,1111
+Original statistics,0.2,Per-record,I54,516,12,22
+Original statistics,0.2,Per-record,I55,432,7,17
+Original statistics,0.2,Per-record,I56,341,5,7
+Original statistics,0.2,Per-record,I57,194,8,21
+Original statistics,0.2,Per-record,I58,465,12,12
+Original statistics,0.2,Per-record,I59,430,73,81
+Original statistics,0.2,Per-record,I60,495,0,0
+Original statistics,0.2,Per-record,I61,291,0,0
+Original statistics,0.2,Per-record,I62,453,447,795
+Original statistics,0.2,Per-record,I63,397,121,138
+Original statistics,0.2,Per-record,I64,383,21,23
+Original statistics,0.2,Per-record,I65,528,338,382
+Original statistics,0.2,Per-record,I66,464,171,200
+Original statistics,0.2,Per-record,I67,595,521,531
+Original statistics,0.2,Per-record,I68,532,160,161
+Original statistics,0.2,Per-record,I69,436,166,167
+Original statistics,0.2,Per-record,I70,334,0,0
+Original statistics,0.2,Per-record,I71,334,0,0
+Original statistics,0.2,Per-record,I72,453,246,386
+Original statistics,0.2,Per-record,I73,399,7,70
+Original statistics,0.2,Per-record,I74,482,274,274
+Original statistics,0.2,Per-record,I75,421,421,613
+Original statistics,0.2,Shared,I01,1301,256,344
+Original statistics,0.2,Shared,I02,374,82,229
+Original statistics,0.2,Shared,I03,904,101,125
+Original statistics,0.2,Shared,I04,501,80,121
+Original statistics,0.2,Shared,I05,283,219,247
+Original statistics,0.2,Shared,I06,34,7,9
+Original statistics,0.2,Shared,I07,20,1,1
+Original statistics,0.2,Shared,I08,393,329,351
+Original statistics,0.2,Shared,I09,93,40,41
+Original statistics,0.2,Shared,I10,612,83,83
+Original statistics,0.2,Shared,I11,7,4,4
+Original statistics,0.2,Shared,I12,9,6,6
+Original statistics,0.2,Shared,I13,230,230,230
+Original statistics,0.2,Shared,I14,65,64,64
+Original statistics,0.2,Shared,I15,10,1,3
+Original statistics,0.2,Shared,I16,963,1,2
+Original statistics,0.2,Shared,I17,116,4,27
+Original statistics,0.2,Shared,I18,568,363,366
+Original statistics,0.2,Shared,I19,641,549,850
+Original statistics,0.2,Shared,I20,47,46,111
+Original statistics,0.2,Shared,I21,7,7,8
+Original statistics,0.2,Shared,I22,90,89,185
+Original statistics,0.2,Shared,I23,19,13,13
+Original statistics,0.2,Shared,I24,419,5,6
+Original statistics,0.2,Shared,I25,86,3,5
+Original statistics,0.2,Shared,I26,13,2,4
+Original statistics,0.2,Shared,I27,887,720,720
+Original statistics,0.2,Shared,I28,18,4,4
+Original statistics,0.2,Shared,I29,349,307,783
+Original statistics,0.2,Shared,I30,268,261,756
+Original statistics,0.2,Shared,I31,1592,982,1365
+Original statistics,0.2,Shared,I32,22,22,57
+Original statistics,0.2,Shared,I33,0,0,1
+Original statistics,0.2,Shared,I34,0,0,0
+Original statistics,0.2,Shared,I35,473,405,458
+Original statistics,0.2,Shared,I36,526,409,450
+Original statistics,0.2,Shared,I37,456,451,452
+Original statistics,0.2,Shared,I38,560,491,545
+Original statistics,0.2,Shared,I39,305,302,313
+Original statistics,0.2,Shared,I40,367,90,92
+Original statistics,0.2,Shared,I41,4,0,1
+Original statistics,0.2,Shared,I42,1733,1552,1554
+Original statistics,0.2,Shared,I43,1125,1118,1120
+Original statistics,0.2,Shared,I44,682,682,684
+Original statistics,0.2,Shared,I45,490,490,491
+Original statistics,0.2,Shared,I46,448,417,422
+Original statistics,0.2,Shared,I47,140,93,93
+Original statistics,0.2,Shared,I48,239,235,235
+Original statistics,0.2,Shared,I49,26,26,27
+Original statistics,0.2,Shared,I50,10,0,4
+Original statistics,0.2,Shared,I51,917,803,803
+Original statistics,0.2,Shared,I52,137,137,137
+Original statistics,0.2,Shared,I53,1123,1107,1111
+Original statistics,0.2,Shared,I54,1632,12,22
+Original statistics,0.2,Shared,I55,1341,10,17
+Original statistics,0.2,Shared,I56,1255,5,7
+Original statistics,0.2,Shared,I57,18,8,21
+Original statistics,0.2,Shared,I58,39,12,12
+Original statistics,0.2,Shared,I59,86,57,81
+Original statistics,0.2,Shared,I60,243,0,0
+Original statistics,0.2,Shared,I61,0,0,0
+Original statistics,0.2,Shared,I62,819,761,795
+Original statistics,0.2,Shared,I63,114,110,138
+Original statistics,0.2,Shared,I64,24,21,23
+Original statistics,0.2,Shared,I65,464,336,382
+Original statistics,0.2,Shared,I66,197,168,200
+Original statistics,0.2,Shared,I67,766,523,531
+Original statistics,0.2,Shared,I68,1155,160,161
+Original statistics,0.2,Shared,I69,187,165,167
+Original statistics,0.2,Shared,I70,640,0,0
+Original statistics,0.2,Shared,I71,69,0,0
+Original statistics,0.2,Shared,I72,1115,353,386
+Original statistics,0.2,Shared,I73,1988,67,70
+Original statistics,0.2,Shared,I74,525,274,274
+Original statistics,0.2,Shared,I75,1451,613,613
+Original statistics,0.2,Minimum coverage + shared,I01,1147,224,344
+Original statistics,0.2,Minimum coverage + shared,I02,318,61,229
+Original statistics,0.2,Minimum coverage + shared,I03,380,76,125
+Original statistics,0.2,Minimum coverage + shared,I04,248,60,121
+Original statistics,0.2,Minimum coverage + shared,I05,233,205,247
+Original statistics,0.2,Minimum coverage + shared,I06,249,7,9
+Original statistics,0.2,Minimum coverage + shared,I07,271,1,1
+Original statistics,0.2,Minimum coverage + shared,I08,356,312,351
+Original statistics,0.2,Minimum coverage + shared,I09,300,40,41
+Original statistics,0.2,Minimum coverage + shared,I10,506,83,83
+Original statistics,0.2,Minimum coverage + shared,I11,211,4,4
+Original statistics,0.2,Minimum coverage + shared,I12,281,6,6
+Original statistics,0.2,Minimum coverage + shared,I13,230,230,230
+Original statistics,0.2,Minimum coverage + shared,I14,187,64,64
+Original statistics,0.2,Minimum coverage + shared,I15,264,3,3
+Original statistics,0.2,Minimum coverage + shared,I16,694,1,2
+Original statistics,0.2,Minimum coverage + shared,I17,161,4,27
+Original statistics,0.2,Minimum coverage + shared,I18,554,363,366
+Original statistics,0.2,Minimum coverage + shared,I19,540,460,850
+Original statistics,0.2,Minimum coverage + shared,I20,260,52,111
+Original statistics,0.2,Minimum coverage + shared,I21,219,8,8
+Original statistics,0.2,Minimum coverage + shared,I22,305,102,185
+Original statistics,0.2,Minimum coverage + shared,I23,221,13,13
+Original statistics,0.2,Minimum coverage + shared,I24,257,5,6
+Original statistics,0.2,Minimum coverage + shared,I25,172,4,5
+Original statistics,0.2,Minimum coverage + shared,I26,151,3,4
+Original statistics,0.2,Minimum coverage + shared,I27,849,720,720
+Original statistics,0.2,Minimum coverage + shared,I28,172,4,4
+Original statistics,0.2,Minimum coverage + shared,I29,297,270,783
+Original statistics,0.2,Minimum coverage + shared,I30,246,240,756
+Original statistics,0.2,Minimum coverage + shared,I31,1466,921,1365
+Original statistics,0.2,Minimum coverage + shared,I32,163,57,57
+Original statistics,0.2,Minimum coverage + shared,I33,184,0,1
+Original statistics,0.2,Minimum coverage + shared,I34,195,0,0
+Original statistics,0.2,Minimum coverage + shared,I35,456,402,458
+Original statistics,0.2,Minimum coverage + shared,I36,510,408,450
+Original statistics,0.2,Minimum coverage + shared,I37,455,451,452
+Original statistics,0.2,Minimum coverage + shared,I38,524,480,545
+Original statistics,0.2,Minimum coverage + shared,I39,303,300,313
+Original statistics,0.2,Minimum coverage + shared,I40,297,90,92
+Original statistics,0.2,Minimum coverage + shared,I41,164,0,1
+Original statistics,0.2,Minimum coverage + shared,I42,1695,1552,1554
+Original statistics,0.2,Minimum coverage + shared,I43,1122,1117,1120
+Original statistics,0.2,Minimum coverage + shared,I44,682,682,684
+Original statistics,0.2,Minimum coverage + shared,I45,490,490,491
+Original statistics,0.2,Minimum coverage + shared,I46,443,416,422
+Original statistics,0.2,Minimum coverage + shared,I47,196,93,93
+Original statistics,0.2,Minimum coverage + shared,I48,237,235,235
+Original statistics,0.2,Minimum coverage + shared,I49,215,26,27
+Original statistics,0.2,Minimum coverage + shared,I50,300,0,4
+Original statistics,0.2,Minimum coverage + shared,I51,894,803,803
+Original statistics,0.2,Minimum coverage + shared,I52,175,137,137
+Original statistics,0.2,Minimum coverage + shared,I53,1121,1107,1111
+Original statistics,0.2,Minimum coverage + shared,I54,1367,12,22
+Original statistics,0.2,Minimum coverage + shared,I55,855,7,17
+Original statistics,0.2,Minimum coverage + shared,I56,757,5,7
+Original statistics,0.2,Minimum coverage + shared,I57,97,8,21
+Original statistics,0.2,Minimum coverage + shared,I58,233,12,12
+Original statistics,0.2,Minimum coverage + shared,I59,215,72,81
+Original statistics,0.2,Minimum coverage + shared,I60,248,0,0
+Original statistics,0.2,Minimum coverage + shared,I61,146,0,0
+Original statistics,0.2,Minimum coverage + shared,I62,802,758,795
+Original statistics,0.2,Minimum coverage + shared,I63,199,121,138
+Original statistics,0.2,Minimum coverage + shared,I64,192,21,23
+Original statistics,0.2,Minimum coverage + shared,I65,426,331,382
+Original statistics,0.2,Minimum coverage + shared,I66,232,168,200
+Original statistics,0.2,Minimum coverage + shared,I67,689,522,531
+Original statistics,0.2,Minimum coverage + shared,I68,767,160,161
+Original statistics,0.2,Minimum coverage + shared,I69,218,165,167
+Original statistics,0.2,Minimum coverage + shared,I70,187,0,0
+Original statistics,0.2,Minimum coverage + shared,I71,167,0,0
+Original statistics,0.2,Minimum coverage + shared,I72,1111,349,386
+Original statistics,0.2,Minimum coverage + shared,I73,1982,61,70
+Original statistics,0.2,Minimum coverage + shared,I74,451,274,274
+Original statistics,0.2,Minimum coverage + shared,I75,923,613,613
+Robust statistics + RR,0.05,Per-record,I01,149,35,344
+Robust statistics + RR,0.05,Per-record,I02,135,107,229
+Robust statistics + RR,0.05,Per-record,I03,127,108,125
+Robust statistics + RR,0.05,Per-record,I04,124,85,121
+Robust statistics + RR,0.05,Per-record,I05,79,77,247
+Robust statistics + RR,0.05,Per-record,I06,125,7,9
+Robust statistics + RR,0.05,Per-record,I07,136,1,1
+Robust statistics + RR,0.05,Per-record,I08,107,107,351
+Robust statistics + RR,0.05,Per-record,I09,150,41,41
+Robust statistics + RR,0.05,Per-record,I10,182,83,83
+Robust statistics + RR,0.05,Per-record,I11,106,4,4
+Robust statistics + RR,0.05,Per-record,I12,141,6,6
+Robust statistics + RR,0.05,Per-record,I13,102,102,230
+Robust statistics + RR,0.05,Per-record,I14,94,64,64
+Robust statistics + RR,0.05,Per-record,I15,132,3,3
+Robust statistics + RR,0.05,Per-record,I16,77,2,2
+Robust statistics + RR,0.05,Per-record,I17,81,20,27
+Robust statistics + RR,0.05,Per-record,I18,155,154,366
+Robust statistics + RR,0.05,Per-record,I19,101,101,850
+Robust statistics + RR,0.05,Per-record,I20,130,45,111
+Robust statistics + RR,0.05,Per-record,I21,110,8,8
+Robust statistics + RR,0.05,Per-record,I22,153,90,185
+Robust statistics + RR,0.05,Per-record,I23,111,13,13
+Robust statistics + RR,0.05,Per-record,I24,129,6,6
+Robust statistics + RR,0.05,Per-record,I25,86,4,5
+Robust statistics + RR,0.05,Per-record,I26,76,4,4
+Robust statistics + RR,0.05,Per-record,I27,131,131,720
+Robust statistics + RR,0.05,Per-record,I28,86,4,4
+Robust statistics + RR,0.05,Per-record,I29,132,124,783
+Robust statistics + RR,0.05,Per-record,I30,123,123,756
+Robust statistics + RR,0.05,Per-record,I31,160,159,1365
+Robust statistics + RR,0.05,Per-record,I32,82,55,57
+Robust statistics + RR,0.05,Per-record,I33,92,0,1
+Robust statistics + RR,0.05,Per-record,I34,98,0,0
+Robust statistics + RR,0.05,Per-record,I35,184,184,458
+Robust statistics + RR,0.05,Per-record,I36,196,196,450
+Robust statistics + RR,0.05,Per-record,I37,124,124,452
+Robust statistics + RR,0.05,Per-record,I38,135,135,545
+Robust statistics + RR,0.05,Per-record,I39,89,89,313
+Robust statistics + RR,0.05,Per-record,I40,137,92,92
+Robust statistics + RR,0.05,Per-record,I41,82,1,1
+Robust statistics + RR,0.05,Per-record,I42,156,156,1554
+Robust statistics + RR,0.05,Per-record,I43,111,111,1120
+Robust statistics + RR,0.05,Per-record,I44,125,125,684
+Robust statistics + RR,0.05,Per-record,I45,97,97,491
+Robust statistics + RR,0.05,Per-record,I46,133,133,422
+Robust statistics + RR,0.05,Per-record,I47,98,68,93
+Robust statistics + RR,0.05,Per-record,I48,118,118,235
+Robust statistics + RR,0.05,Per-record,I49,108,26,27
+Robust statistics + RR,0.05,Per-record,I50,150,0,4
+Robust statistics + RR,0.05,Per-record,I51,139,139,803
+Robust statistics + RR,0.05,Per-record,I52,88,88,137
+Robust statistics + RR,0.05,Per-record,I53,114,113,1111
+Robust statistics + RR,0.05,Per-record,I54,129,12,22
+Robust statistics + RR,0.05,Per-record,I55,108,10,17
+Robust statistics + RR,0.05,Per-record,I56,86,5,7
+Robust statistics + RR,0.05,Per-record,I57,49,8,21
+Robust statistics + RR,0.05,Per-record,I58,117,12,12
+Robust statistics + RR,0.05,Per-record,I59,108,71,81
+Robust statistics + RR,0.05,Per-record,I60,124,0,0
+Robust statistics + RR,0.05,Per-record,I61,73,0,0
+Robust statistics + RR,0.05,Per-record,I62,114,108,795
+Robust statistics + RR,0.05,Per-record,I63,100,99,138
+Robust statistics + RR,0.05,Per-record,I64,96,22,23
+Robust statistics + RR,0.05,Per-record,I65,132,132,382
+Robust statistics + RR,0.05,Per-record,I66,116,116,200
+Robust statistics + RR,0.05,Per-record,I67,149,148,531
+Robust statistics + RR,0.05,Per-record,I68,133,133,161
+Robust statistics + RR,0.05,Per-record,I69,109,109,167
+Robust statistics + RR,0.05,Per-record,I70,84,0,0
+Robust statistics + RR,0.05,Per-record,I71,84,0,0
+Robust statistics + RR,0.05,Per-record,I72,114,112,386
+Robust statistics + RR,0.05,Per-record,I73,100,62,70
+Robust statistics + RR,0.05,Per-record,I74,121,121,274
+Robust statistics + RR,0.05,Per-record,I75,106,106,613
+Robust statistics + RR,0.05,Shared,I01,60,13,344
+Robust statistics + RR,0.05,Shared,I02,8,2,229
+Robust statistics + RR,0.05,Shared,I03,0,0,125
+Robust statistics + RR,0.05,Shared,I04,4,3,121
+Robust statistics + RR,0.05,Shared,I05,44,44,247
+Robust statistics + RR,0.05,Shared,I06,7,7,9
+Robust statistics + RR,0.05,Shared,I07,1,1,1
+Robust statistics + RR,0.05,Shared,I08,211,211,351
+Robust statistics + RR,0.05,Shared,I09,32,32,41
+Robust statistics + RR,0.05,Shared,I10,73,72,83
+Robust statistics + RR,0.05,Shared,I11,2,2,4
+Robust statistics + RR,0.05,Shared,I12,0,0,6
+Robust statistics + RR,0.05,Shared,I13,7,7,230
+Robust statistics + RR,0.05,Shared,I14,0,0,64
+Robust statistics + RR,0.05,Shared,I15,0,0,3
+Robust statistics + RR,0.05,Shared,I16,1,1,2
+Robust statistics + RR,0.05,Shared,I17,0,0,27
+Robust statistics + RR,0.05,Shared,I18,90,90,366
+Robust statistics + RR,0.05,Shared,I19,28,28,850
+Robust statistics + RR,0.05,Shared,I20,10,10,111
+Robust statistics + RR,0.05,Shared,I21,3,3,8
+Robust statistics + RR,0.05,Shared,I22,27,27,185
+Robust statistics + RR,0.05,Shared,I23,5,5,13
+Robust statistics + RR,0.05,Shared,I24,2,2,6
+Robust statistics + RR,0.05,Shared,I25,0,0,5
+Robust statistics + RR,0.05,Shared,I26,0,0,4
+Robust statistics + RR,0.05,Shared,I27,718,718,720
+Robust statistics + RR,0.05,Shared,I28,5,4,4
+Robust statistics + RR,0.05,Shared,I29,18,18,783
+Robust statistics + RR,0.05,Shared,I30,36,36,756
+Robust statistics + RR,0.05,Shared,I31,66,65,1365
+Robust statistics + RR,0.05,Shared,I32,7,7,57
+Robust statistics + RR,0.05,Shared,I33,1,0,1
+Robust statistics + RR,0.05,Shared,I34,0,0,0
+Robust statistics + RR,0.05,Shared,I35,234,234,458
+Robust statistics + RR,0.05,Shared,I36,180,180,450
+Robust statistics + RR,0.05,Shared,I37,368,368,452
+Robust statistics + RR,0.05,Shared,I38,203,203,545
+Robust statistics + RR,0.05,Shared,I39,228,228,313
+Robust statistics + RR,0.05,Shared,I40,88,84,92
+Robust statistics + RR,0.05,Shared,I41,0,0,1
+Robust statistics + RR,0.05,Shared,I42,340,340,1554
+Robust statistics + RR,0.05,Shared,I43,631,631,1120
+Robust statistics + RR,0.05,Shared,I44,568,568,684
+Robust statistics + RR,0.05,Shared,I45,464,464,491
+Robust statistics + RR,0.05,Shared,I46,298,297,422
+Robust statistics + RR,0.05,Shared,I47,38,37,93
+Robust statistics + RR,0.05,Shared,I48,174,174,235
+Robust statistics + RR,0.05,Shared,I49,22,22,27
+Robust statistics + RR,0.05,Shared,I50,0,0,4
+Robust statistics + RR,0.05,Shared,I51,729,729,803
+Robust statistics + RR,0.05,Shared,I52,60,60,137
+Robust statistics + RR,0.05,Shared,I53,584,582,1111
+Robust statistics + RR,0.05,Shared,I54,17,6,22
+Robust statistics + RR,0.05,Shared,I55,5,4,17
+Robust statistics + RR,0.05,Shared,I56,4,4,7
+Robust statistics + RR,0.05,Shared,I57,6,6,21
+Robust statistics + RR,0.05,Shared,I58,6,6,12
+Robust statistics + RR,0.05,Shared,I59,1,1,81
+Robust statistics + RR,0.05,Shared,I60,0,0,0
+Robust statistics + RR,0.05,Shared,I61,0,0,0
+Robust statistics + RR,0.05,Shared,I62,4,4,795
+Robust statistics + RR,0.05,Shared,I63,36,36,138
+Robust statistics + RR,0.05,Shared,I64,11,11,23
+Robust statistics + RR,0.05,Shared,I65,205,205,382
+Robust statistics + RR,0.05,Shared,I66,82,82,200
+Robust statistics + RR,0.05,Shared,I67,331,330,531
+Robust statistics + RR,0.05,Shared,I68,162,161,161
+Robust statistics + RR,0.05,Shared,I69,168,165,167
+Robust statistics + RR,0.05,Shared,I70,3,0,0
+Robust statistics + RR,0.05,Shared,I71,0,0,0
+Robust statistics + RR,0.05,Shared,I72,319,310,386
+Robust statistics + RR,0.05,Shared,I73,79,48,70
+Robust statistics + RR,0.05,Shared,I74,113,113,274
+Robust statistics + RR,0.05,Shared,I75,511,511,613
+Robust statistics + RR,0.05,Minimum coverage + shared,I01,75,16,344
+Robust statistics + RR,0.05,Minimum coverage + shared,I02,68,54,229
+Robust statistics + RR,0.05,Minimum coverage + shared,I03,64,64,125
+Robust statistics + RR,0.05,Minimum coverage + shared,I04,62,50,121
+Robust statistics + RR,0.05,Minimum coverage + shared,I05,40,40,247
+Robust statistics + RR,0.05,Minimum coverage + shared,I06,63,7,9
+Robust statistics + RR,0.05,Minimum coverage + shared,I07,68,1,1
+Robust statistics + RR,0.05,Minimum coverage + shared,I08,198,198,351
+Robust statistics + RR,0.05,Minimum coverage + shared,I09,75,40,41
+Robust statistics + RR,0.05,Minimum coverage + shared,I10,91,78,83
+Robust statistics + RR,0.05,Minimum coverage + shared,I11,53,4,4
+Robust statistics + RR,0.05,Minimum coverage + shared,I12,71,6,6
+Robust statistics + RR,0.05,Minimum coverage + shared,I13,51,51,230
+Robust statistics + RR,0.05,Minimum coverage + shared,I14,47,45,64
+Robust statistics + RR,0.05,Minimum coverage + shared,I15,66,3,3
+Robust statistics + RR,0.05,Minimum coverage + shared,I16,39,2,2
+Robust statistics + RR,0.05,Minimum coverage + shared,I17,41,11,27
+Robust statistics + RR,0.05,Minimum coverage + shared,I18,78,78,366
+Robust statistics + RR,0.05,Minimum coverage + shared,I19,51,51,850
+Robust statistics + RR,0.05,Minimum coverage + shared,I20,65,43,111
+Robust statistics + RR,0.05,Minimum coverage + shared,I21,55,7,8
+Robust statistics + RR,0.05,Minimum coverage + shared,I22,77,77,185
+Robust statistics + RR,0.05,Minimum coverage + shared,I23,56,13,13
+Robust statistics + RR,0.05,Minimum coverage + shared,I24,65,6,6
+Robust statistics + RR,0.05,Minimum coverage + shared,I25,43,4,5
+Robust statistics + RR,0.05,Minimum coverage + shared,I26,38,3,4
+Robust statistics + RR,0.05,Minimum coverage + shared,I27,713,713,720
+Robust statistics + RR,0.05,Minimum coverage + shared,I28,43,4,4
+Robust statistics + RR,0.05,Minimum coverage + shared,I29,66,62,783
+Robust statistics + RR,0.05,Minimum coverage + shared,I30,62,62,756
+Robust statistics + RR,0.05,Minimum coverage + shared,I31,80,79,1365
+Robust statistics + RR,0.05,Minimum coverage + shared,I32,41,36,57
+Robust statistics + RR,0.05,Minimum coverage + shared,I33,46,0,1
+Robust statistics + RR,0.05,Minimum coverage + shared,I34,49,0,0
+Robust statistics + RR,0.05,Minimum coverage + shared,I35,176,176,458
+Robust statistics + RR,0.05,Minimum coverage + shared,I36,114,114,450
+Robust statistics + RR,0.05,Minimum coverage + shared,I37,349,349,452
+Robust statistics + RR,0.05,Minimum coverage + shared,I38,156,156,545
+Robust statistics + RR,0.05,Minimum coverage + shared,I39,163,163,313
+Robust statistics + RR,0.05,Minimum coverage + shared,I40,69,67,92
+Robust statistics + RR,0.05,Minimum coverage + shared,I41,41,1,1
+Robust statistics + RR,0.05,Minimum coverage + shared,I42,137,137,1554
+Robust statistics + RR,0.05,Minimum coverage + shared,I43,111,111,1120
+Robust statistics + RR,0.05,Minimum coverage + shared,I44,513,513,684
+Robust statistics + RR,0.05,Minimum coverage + shared,I45,437,437,491
+Robust statistics + RR,0.05,Minimum coverage + shared,I46,216,216,422
+Robust statistics + RR,0.05,Minimum coverage + shared,I47,49,44,93
+Robust statistics + RR,0.05,Minimum coverage + shared,I48,145,145,235
+Robust statistics + RR,0.05,Minimum coverage + shared,I49,54,26,27
+Robust statistics + RR,0.05,Minimum coverage + shared,I50,75,0,4
+Robust statistics + RR,0.05,Minimum coverage + shared,I51,352,352,803
+Robust statistics + RR,0.05,Minimum coverage + shared,I52,44,44,137
+Robust statistics + RR,0.05,Minimum coverage + shared,I53,382,380,1111
+Robust statistics + RR,0.05,Minimum coverage + shared,I54,65,11,22
+Robust statistics + RR,0.05,Minimum coverage + shared,I55,54,10,17
+Robust statistics + RR,0.05,Minimum coverage + shared,I56,43,5,7
+Robust statistics + RR,0.05,Minimum coverage + shared,I57,25,8,21
+Robust statistics + RR,0.05,Minimum coverage + shared,I58,59,12,12
+Robust statistics + RR,0.05,Minimum coverage + shared,I59,54,43,81
+Robust statistics + RR,0.05,Minimum coverage + shared,I60,62,0,0
+Robust statistics + RR,0.05,Minimum coverage + shared,I61,37,0,0
+Robust statistics + RR,0.05,Minimum coverage + shared,I62,57,53,795
+Robust statistics + RR,0.05,Minimum coverage + shared,I63,50,50,138
+Robust statistics + RR,0.05,Minimum coverage + shared,I64,48,22,23
+Robust statistics + RR,0.05,Minimum coverage + shared,I65,165,165,382
+Robust statistics + RR,0.05,Minimum coverage + shared,I66,74,74,200
+Robust statistics + RR,0.05,Minimum coverage + shared,I67,215,214,531
+Robust statistics + RR,0.05,Minimum coverage + shared,I68,161,161,161
+Robust statistics + RR,0.05,Minimum coverage + shared,I69,167,165,167
+Robust statistics + RR,0.05,Minimum coverage + shared,I70,42,0,0
+Robust statistics + RR,0.05,Minimum coverage + shared,I71,42,0,0
+Robust statistics + RR,0.05,Minimum coverage + shared,I72,286,279,386
+Robust statistics + RR,0.05,Minimum coverage + shared,I73,73,45,70
+Robust statistics + RR,0.05,Minimum coverage + shared,I74,91,91,274
+Robust statistics + RR,0.05,Minimum coverage + shared,I75,485,485,613
+Robust statistics + RR,0.1,Per-record,I01,297,100,344
+Robust statistics + RR,0.1,Per-record,I02,269,182,229
+Robust statistics + RR,0.1,Per-record,I03,254,122,125
+Robust statistics + RR,0.1,Per-record,I04,248,93,121
+Robust statistics + RR,0.1,Per-record,I05,157,145,247
+Robust statistics + RR,0.1,Per-record,I06,249,7,9
+Robust statistics + RR,0.1,Per-record,I07,271,1,1
+Robust statistics + RR,0.1,Per-record,I08,214,214,351
+Robust statistics + RR,0.1,Per-record,I09,300,41,41
+Robust statistics + RR,0.1,Per-record,I10,363,83,83
+Robust statistics + RR,0.1,Per-record,I11,211,4,4
+Robust statistics + RR,0.1,Per-record,I12,281,6,6
+Robust statistics + RR,0.1,Per-record,I13,203,203,230
+Robust statistics + RR,0.1,Per-record,I14,187,64,64
+Robust statistics + RR,0.1,Per-record,I15,264,3,3
+Robust statistics + RR,0.1,Per-record,I16,153,2,2
+Robust statistics + RR,0.1,Per-record,I17,161,21,27
+Robust statistics + RR,0.1,Per-record,I18,309,288,366
+Robust statistics + RR,0.1,Per-record,I19,202,202,850
+Robust statistics + RR,0.1,Per-record,I20,260,51,111
+Robust statistics + RR,0.1,Per-record,I21,219,8,8
+Robust statistics + RR,0.1,Per-record,I22,305,98,185
+Robust statistics + RR,0.1,Per-record,I23,221,13,13
+Robust statistics + RR,0.1,Per-record,I24,257,6,6
+Robust statistics + RR,0.1,Per-record,I25,172,4,5
+Robust statistics + RR,0.1,Per-record,I26,151,4,4
+Robust statistics + RR,0.1,Per-record,I27,261,261,720
+Robust statistics + RR,0.1,Per-record,I28,172,4,4
+Robust statistics + RR,0.1,Per-record,I29,264,251,783
+Robust statistics + RR,0.1,Per-record,I30,246,246,756
+Robust statistics + RR,0.1,Per-record,I31,319,316,1365
+Robust statistics + RR,0.1,Per-record,I32,163,57,57
+Robust statistics + RR,0.1,Per-record,I33,184,0,1
+Robust statistics + RR,0.1,Per-record,I34,195,0,0
+Robust statistics + RR,0.1,Per-record,I35,368,366,458
+Robust statistics + RR,0.1,Per-record,I36,391,375,450
+Robust statistics + RR,0.1,Per-record,I37,247,247,452
+Robust statistics + RR,0.1,Per-record,I38,270,270,545
+Robust statistics + RR,0.1,Per-record,I39,178,178,313
+Robust statistics + RR,0.1,Per-record,I40,273,92,92
+Robust statistics + RR,0.1,Per-record,I41,164,1,1
+Robust statistics + RR,0.1,Per-record,I42,311,311,1554
+Robust statistics + RR,0.1,Per-record,I43,221,221,1120
+Robust statistics + RR,0.1,Per-record,I44,250,250,684
+Robust statistics + RR,0.1,Per-record,I45,193,193,491
+Robust statistics + RR,0.1,Per-record,I46,266,266,422
+Robust statistics + RR,0.1,Per-record,I47,196,92,93
+Robust statistics + RR,0.1,Per-record,I48,236,233,235
+Robust statistics + RR,0.1,Per-record,I49,215,26,27
+Robust statistics + RR,0.1,Per-record,I50,300,0,4
+Robust statistics + RR,0.1,Per-record,I51,278,278,803
+Robust statistics + RR,0.1,Per-record,I52,175,137,137
+Robust statistics + RR,0.1,Per-record,I53,227,226,1111
+Robust statistics + RR,0.1,Per-record,I54,258,12,22
+Robust statistics + RR,0.1,Per-record,I55,216,10,17
+Robust statistics + RR,0.1,Per-record,I56,171,5,7
+Robust statistics + RR,0.1,Per-record,I57,97,8,21
+Robust statistics + RR,0.1,Per-record,I58,233,12,12
+Robust statistics + RR,0.1,Per-record,I59,215,74,81
+Robust statistics + RR,0.1,Per-record,I60,248,0,0
+Robust statistics + RR,0.1,Per-record,I61,146,0,0
+Robust statistics + RR,0.1,Per-record,I62,227,220,795
+Robust statistics + RR,0.1,Per-record,I63,199,126,138
+Robust statistics + RR,0.1,Per-record,I64,192,22,23
+Robust statistics + RR,0.1,Per-record,I65,264,264,382
+Robust statistics + RR,0.1,Per-record,I66,232,170,200
+Robust statistics + RR,0.1,Per-record,I67,298,297,531
+Robust statistics + RR,0.1,Per-record,I68,266,161,161
+Robust statistics + RR,0.1,Per-record,I69,218,167,167
+Robust statistics + RR,0.1,Per-record,I70,167,0,0
+Robust statistics + RR,0.1,Per-record,I71,167,0,0
+Robust statistics + RR,0.1,Per-record,I72,227,221,386
+Robust statistics + RR,0.1,Per-record,I73,200,68,70
+Robust statistics + RR,0.1,Per-record,I74,241,226,274
+Robust statistics + RR,0.1,Per-record,I75,211,211,613
+Robust statistics + RR,0.1,Shared,I01,614,268,344
+Robust statistics + RR,0.1,Shared,I02,87,68,229
+Robust statistics + RR,0.1,Shared,I03,16,16,125
+Robust statistics + RR,0.1,Shared,I04,18,15,121
+Robust statistics + RR,0.1,Shared,I05,121,113,247
+Robust statistics + RR,0.1,Shared,I06,8,7,9
+Robust statistics + RR,0.1,Shared,I07,1,1,1
+Robust statistics + RR,0.1,Shared,I08,302,291,351
+Robust statistics + RR,0.1,Shared,I09,44,40,41
+Robust statistics + RR,0.1,Shared,I10,99,79,83
+Robust statistics + RR,0.1,Shared,I11,4,4,4
+Robust statistics + RR,0.1,Shared,I12,4,4,6
+Robust statistics + RR,0.1,Shared,I13,166,166,230
+Robust statistics + RR,0.1,Shared,I14,5,3,64
+Robust statistics + RR,0.1,Shared,I15,3,2,3
+Robust statistics + RR,0.1,Shared,I16,6,2,2
+Robust statistics + RR,0.1,Shared,I17,4,3,27
+Robust statistics + RR,0.1,Shared,I18,320,291,366
+Robust statistics + RR,0.1,Shared,I19,623,619,850
+Robust statistics + RR,0.1,Shared,I20,43,40,111
+Robust statistics + RR,0.1,Shared,I21,6,6,8
+Robust statistics + RR,0.1,Shared,I22,85,83,185
+Robust statistics + RR,0.1,Shared,I23,14,13,13
+Robust statistics + RR,0.1,Shared,I24,23,6,6
+Robust statistics + RR,0.1,Shared,I25,0,0,5
+Robust statistics + RR,0.1,Shared,I26,0,0,4
+Robust statistics + RR,0.1,Shared,I27,722,720,720
+Robust statistics + RR,0.1,Shared,I28,6,4,4
+Robust statistics + RR,0.1,Shared,I29,348,334,783
+Robust statistics + RR,0.1,Shared,I30,337,337,756
+Robust statistics + RR,0.1,Shared,I31,780,756,1365
+Robust statistics + RR,0.1,Shared,I32,26,25,57
+Robust statistics + RR,0.1,Shared,I33,25,0,1
+Robust statistics + RR,0.1,Shared,I34,32,0,0
+Robust statistics + RR,0.1,Shared,I35,459,409,458
+Robust statistics + RR,0.1,Shared,I36,500,415,450
+Robust statistics + RR,0.1,Shared,I37,445,445,452
+Robust statistics + RR,0.1,Shared,I38,475,470,545
+Robust statistics + RR,0.1,Shared,I39,310,310,313
+Robust statistics + RR,0.1,Shared,I40,119,92,92
+Robust statistics + RR,0.1,Shared,I41,1,0,1
+Robust statistics + RR,0.1,Shared,I42,1404,1397,1554
+Robust statistics + RR,0.1,Shared,I43,1115,1111,1120
+Robust statistics + RR,0.1,Shared,I44,675,675,684
+Robust statistics + RR,0.1,Shared,I45,486,486,491
+Robust statistics + RR,0.1,Shared,I46,408,404,422
+Robust statistics + RR,0.1,Shared,I47,138,84,93
+Robust statistics + RR,0.1,Shared,I48,253,235,235
+Robust statistics + RR,0.1,Shared,I49,26,26,27
+Robust statistics + RR,0.1,Shared,I50,3,0,4
+Robust statistics + RR,0.1,Shared,I51,806,802,803
+Robust statistics + RR,0.1,Shared,I52,137,137,137
+Robust statistics + RR,0.1,Shared,I53,1115,1106,1111
+Robust statistics + RR,0.1,Shared,I54,392,13,22
+Robust statistics + RR,0.1,Shared,I55,25,10,17
+Robust statistics + RR,0.1,Shared,I56,61,5,7
+Robust statistics + RR,0.1,Shared,I57,12,7,21
+Robust statistics + RR,0.1,Shared,I58,11,11,12
+Robust statistics + RR,0.1,Shared,I59,39,31,81
+Robust statistics + RR,0.1,Shared,I60,0,0,0
+Robust statistics + RR,0.1,Shared,I61,0,0,0
+Robust statistics + RR,0.1,Shared,I62,145,139,795
+Robust statistics + RR,0.1,Shared,I63,96,95,138
+Robust statistics + RR,0.1,Shared,I64,19,19,23
+Robust statistics + RR,0.1,Shared,I65,326,322,382
+Robust statistics + RR,0.1,Shared,I66,169,168,200
+Robust statistics + RR,0.1,Shared,I67,521,516,531
+Robust statistics + RR,0.1,Shared,I68,174,161,161
+Robust statistics + RR,0.1,Shared,I69,173,167,167
+Robust statistics + RR,0.1,Shared,I70,126,0,0
+Robust statistics + RR,0.1,Shared,I71,16,0,0
+Robust statistics + RR,0.1,Shared,I72,406,370,386
+Robust statistics + RR,0.1,Shared,I73,129,66,70
+Robust statistics + RR,0.1,Shared,I74,239,225,274
+Robust statistics + RR,0.1,Shared,I75,588,588,613
+Robust statistics + RR,0.1,Minimum coverage + shared,I01,245,72,344
+Robust statistics + RR,0.1,Minimum coverage + shared,I02,135,107,229
+Robust statistics + RR,0.1,Minimum coverage + shared,I03,127,108,125
+Robust statistics + RR,0.1,Minimum coverage + shared,I04,124,85,121
+Robust statistics + RR,0.1,Minimum coverage + shared,I05,79,77,247
+Robust statistics + RR,0.1,Minimum coverage + shared,I06,125,7,9
+Robust statistics + RR,0.1,Minimum coverage + shared,I07,136,1,1
+Robust statistics + RR,0.1,Minimum coverage + shared,I08,254,253,351
+Robust statistics + RR,0.1,Minimum coverage + shared,I09,150,41,41
+Robust statistics + RR,0.1,Minimum coverage + shared,I10,182,83,83
+Robust statistics + RR,0.1,Minimum coverage + shared,I11,106,4,4
+Robust statistics + RR,0.1,Minimum coverage + shared,I12,141,6,6
+Robust statistics + RR,0.1,Minimum coverage + shared,I13,102,102,230
+Robust statistics + RR,0.1,Minimum coverage + shared,I14,94,64,64
+Robust statistics + RR,0.1,Minimum coverage + shared,I15,132,3,3
+Robust statistics + RR,0.1,Minimum coverage + shared,I16,77,2,2
+Robust statistics + RR,0.1,Minimum coverage + shared,I17,81,20,27
+Robust statistics + RR,0.1,Minimum coverage + shared,I18,231,228,366
+Robust statistics + RR,0.1,Minimum coverage + shared,I19,276,276,850
+Robust statistics + RR,0.1,Minimum coverage + shared,I20,130,45,111
+Robust statistics + RR,0.1,Minimum coverage + shared,I21,110,8,8
+Robust statistics + RR,0.1,Minimum coverage + shared,I22,153,90,185
+Robust statistics + RR,0.1,Minimum coverage + shared,I23,111,13,13
+Robust statistics + RR,0.1,Minimum coverage + shared,I24,129,6,6
+Robust statistics + RR,0.1,Minimum coverage + shared,I25,86,4,5
+Robust statistics + RR,0.1,Minimum coverage + shared,I26,76,4,4
+Robust statistics + RR,0.1,Minimum coverage + shared,I27,721,720,720
+Robust statistics + RR,0.1,Minimum coverage + shared,I28,86,4,4
+Robust statistics + RR,0.1,Minimum coverage + shared,I29,132,124,783
+Robust statistics + RR,0.1,Minimum coverage + shared,I30,123,123,756
+Robust statistics + RR,0.1,Minimum coverage + shared,I31,334,331,1365
+Robust statistics + RR,0.1,Minimum coverage + shared,I32,82,55,57
+Robust statistics + RR,0.1,Minimum coverage + shared,I33,92,0,1
+Robust statistics + RR,0.1,Minimum coverage + shared,I34,98,0,0
+Robust statistics + RR,0.1,Minimum coverage + shared,I35,332,332,458
+Robust statistics + RR,0.1,Minimum coverage + shared,I36,332,329,450
+Robust statistics + RR,0.1,Minimum coverage + shared,I37,431,431,452
+Robust statistics + RR,0.1,Minimum coverage + shared,I38,377,377,545
+Robust statistics + RR,0.1,Minimum coverage + shared,I39,284,284,313
+Robust statistics + RR,0.1,Minimum coverage + shared,I40,137,92,92
+Robust statistics + RR,0.1,Minimum coverage + shared,I41,82,1,1
+Robust statistics + RR,0.1,Minimum coverage + shared,I42,1248,1246,1554
+Robust statistics + RR,0.1,Minimum coverage + shared,I43,1073,1072,1120
+Robust statistics + RR,0.1,Minimum coverage + shared,I44,661,661,684
+Robust statistics + RR,0.1,Minimum coverage + shared,I45,484,484,491
+Robust statistics + RR,0.1,Minimum coverage + shared,I46,384,382,422
+Robust statistics + RR,0.1,Minimum coverage + shared,I47,98,68,93
+Robust statistics + RR,0.1,Minimum coverage + shared,I48,230,230,235
+Robust statistics + RR,0.1,Minimum coverage + shared,I49,108,26,27
+Robust statistics + RR,0.1,Minimum coverage + shared,I50,150,0,4
+Robust statistics + RR,0.1,Minimum coverage + shared,I51,803,802,803
+Robust statistics + RR,0.1,Minimum coverage + shared,I52,137,137,137
+Robust statistics + RR,0.1,Minimum coverage + shared,I53,1106,1100,1111
+Robust statistics + RR,0.1,Minimum coverage + shared,I54,129,12,22
+Robust statistics + RR,0.1,Minimum coverage + shared,I55,108,10,17
+Robust statistics + RR,0.1,Minimum coverage + shared,I56,86,5,7
+Robust statistics + RR,0.1,Minimum coverage + shared,I57,49,8,21
+Robust statistics + RR,0.1,Minimum coverage + shared,I58,117,12,12
+Robust statistics + RR,0.1,Minimum coverage + shared,I59,108,71,81
+Robust statistics + RR,0.1,Minimum coverage + shared,I60,124,0,0
+Robust statistics + RR,0.1,Minimum coverage + shared,I61,73,0,0
+Robust statistics + RR,0.1,Minimum coverage + shared,I62,114,108,795
+Robust statistics + RR,0.1,Minimum coverage + shared,I63,100,99,138
+Robust statistics + RR,0.1,Minimum coverage + shared,I64,96,22,23
+Robust statistics + RR,0.1,Minimum coverage + shared,I65,288,288,382
+Robust statistics + RR,0.1,Minimum coverage + shared,I66,134,134,200
+Robust statistics + RR,0.1,Minimum coverage + shared,I67,466,463,531
+Robust statistics + RR,0.1,Minimum coverage + shared,I68,165,161,161
+Robust statistics + RR,0.1,Minimum coverage + shared,I69,169,165,167
+Robust statistics + RR,0.1,Minimum coverage + shared,I70,84,0,0
+Robust statistics + RR,0.1,Minimum coverage + shared,I71,84,0,0
+Robust statistics + RR,0.1,Minimum coverage + shared,I72,372,354,386
+Robust statistics + RR,0.1,Minimum coverage + shared,I73,100,62,70
+Robust statistics + RR,0.1,Minimum coverage + shared,I74,185,184,274
+Robust statistics + RR,0.1,Minimum coverage + shared,I75,566,566,613
+Robust statistics + RR,0.2,Per-record,I01,594,260,344
+Robust statistics + RR,0.2,Per-record,I02,537,229,229
+Robust statistics + RR,0.2,Per-record,I03,507,124,125
+Robust statistics + RR,0.2,Per-record,I04,496,107,121
+Robust statistics + RR,0.2,Per-record,I05,313,226,247
+Robust statistics + RR,0.2,Per-record,I06,498,7,9
+Robust statistics + RR,0.2,Per-record,I07,541,1,1
+Robust statistics + RR,0.2,Per-record,I08,428,349,351
+Robust statistics + RR,0.2,Per-record,I09,600,41,41
+Robust statistics + RR,0.2,Per-record,I10,726,83,83
+Robust statistics + RR,0.2,Per-record,I11,421,4,4
+Robust statistics + RR,0.2,Per-record,I12,562,6,6
+Robust statistics + RR,0.2,Per-record,I13,405,230,230
+Robust statistics + RR,0.2,Per-record,I14,374,64,64
+Robust statistics + RR,0.2,Per-record,I15,527,3,3
+Robust statistics + RR,0.2,Per-record,I16,306,2,2
+Robust statistics + RR,0.2,Per-record,I17,322,21,27
+Robust statistics + RR,0.2,Per-record,I18,618,360,366
+Robust statistics + RR,0.2,Per-record,I19,403,403,850
+Robust statistics + RR,0.2,Per-record,I20,519,52,111
+Robust statistics + RR,0.2,Per-record,I21,437,8,8
+Robust statistics + RR,0.2,Per-record,I22,609,101,185
+Robust statistics + RR,0.2,Per-record,I23,441,13,13
+Robust statistics + RR,0.2,Per-record,I24,514,6,6
+Robust statistics + RR,0.2,Per-record,I25,343,4,5
+Robust statistics + RR,0.2,Per-record,I26,302,4,4
+Robust statistics + RR,0.2,Per-record,I27,522,522,720
+Robust statistics + RR,0.2,Per-record,I28,344,4,4
+Robust statistics + RR,0.2,Per-record,I29,527,503,783
+Robust statistics + RR,0.2,Per-record,I30,491,489,756
+Robust statistics + RR,0.2,Per-record,I31,637,622,1365
+Robust statistics + RR,0.2,Per-record,I32,325,57,57
+Robust statistics + RR,0.2,Per-record,I33,367,0,1
+Robust statistics + RR,0.2,Per-record,I34,390,0,0
+Robust statistics + RR,0.2,Per-record,I35,735,448,458
+Robust statistics + RR,0.2,Per-record,I36,782,435,450
+Robust statistics + RR,0.2,Per-record,I37,493,449,452
+Robust statistics + RR,0.2,Per-record,I38,539,529,545
+Robust statistics + RR,0.2,Per-record,I39,355,312,313
+Robust statistics + RR,0.2,Per-record,I40,545,92,92
+Robust statistics + RR,0.2,Per-record,I41,327,1,1
+Robust statistics + RR,0.2,Per-record,I42,622,622,1554
+Robust statistics + RR,0.2,Per-record,I43,442,442,1120
+Robust statistics + RR,0.2,Per-record,I44,499,499,684
+Robust statistics + RR,0.2,Per-record,I45,386,386,491
+Robust statistics + RR,0.2,Per-record,I46,532,413,422
+Robust statistics + RR,0.2,Per-record,I47,391,93,93
+Robust statistics + RR,0.2,Per-record,I48,472,235,235
+Robust statistics + RR,0.2,Per-record,I49,430,26,27
+Robust statistics + RR,0.2,Per-record,I50,599,0,4
+Robust statistics + RR,0.2,Per-record,I51,556,556,803
+Robust statistics + RR,0.2,Per-record,I52,350,137,137
+Robust statistics + RR,0.2,Per-record,I53,454,452,1111
+Robust statistics + RR,0.2,Per-record,I54,516,14,22
+Robust statistics + RR,0.2,Per-record,I55,432,10,17
+Robust statistics + RR,0.2,Per-record,I56,341,5,7
+Robust statistics + RR,0.2,Per-record,I57,194,8,21
+Robust statistics + RR,0.2,Per-record,I58,465,12,12
+Robust statistics + RR,0.2,Per-record,I59,430,74,81
+Robust statistics + RR,0.2,Per-record,I60,495,0,0
+Robust statistics + RR,0.2,Per-record,I61,291,0,0
+Robust statistics + RR,0.2,Per-record,I62,453,440,795
+Robust statistics + RR,0.2,Per-record,I63,397,126,138
+Robust statistics + RR,0.2,Per-record,I64,383,22,23
+Robust statistics + RR,0.2,Per-record,I65,528,356,382
+Robust statistics + RR,0.2,Per-record,I66,464,172,200
+Robust statistics + RR,0.2,Per-record,I67,595,522,531
+Robust statistics + RR,0.2,Per-record,I68,532,161,161
+Robust statistics + RR,0.2,Per-record,I69,436,167,167
+Robust statistics + RR,0.2,Per-record,I70,334,0,0
+Robust statistics + RR,0.2,Per-record,I71,334,0,0
+Robust statistics + RR,0.2,Per-record,I72,453,375,386
+Robust statistics + RR,0.2,Per-record,I73,399,69,70
+Robust statistics + RR,0.2,Per-record,I74,482,274,274
+Robust statistics + RR,0.2,Per-record,I75,421,421,613
+Robust statistics + RR,0.2,Shared,I01,1058,327,344
+Robust statistics + RR,0.2,Shared,I02,285,188,229
+Robust statistics + RR,0.2,Shared,I03,127,108,125
+Robust statistics + RR,0.2,Shared,I04,113,82,121
+Robust statistics + RR,0.2,Shared,I05,225,200,247
+Robust statistics + RR,0.2,Shared,I06,31,7,9
+Robust statistics + RR,0.2,Shared,I07,29,1,1
+Robust statistics + RR,0.2,Shared,I08,402,348,351
+Robust statistics + RR,0.2,Shared,I09,70,40,41
+Robust statistics + RR,0.2,Shared,I10,281,83,83
+Robust statistics + RR,0.2,Shared,I11,11,4,4
+Robust statistics + RR,0.2,Shared,I12,13,6,6
+Robust statistics + RR,0.2,Shared,I13,230,230,230
+Robust statistics + RR,0.2,Shared,I14,72,64,64
+Robust statistics + RR,0.2,Shared,I15,4,3,3
+Robust statistics + RR,0.2,Shared,I16,60,2,2
+Robust statistics + RR,0.2,Shared,I17,42,11,27
+Robust statistics + RR,0.2,Shared,I18,563,359,366
+Robust statistics + RR,0.2,Shared,I19,841,788,850
+Robust statistics + RR,0.2,Shared,I20,174,46,111
+Robust statistics + RR,0.2,Shared,I21,36,7,8
+Robust statistics + RR,0.2,Shared,I22,234,95,185
+Robust statistics + RR,0.2,Shared,I23,93,13,13
+Robust statistics + RR,0.2,Shared,I24,1217,6,6
+Robust statistics + RR,0.2,Shared,I25,12,2,5
+Robust statistics + RR,0.2,Shared,I26,7,1,4
+Robust statistics + RR,0.2,Shared,I27,875,720,720
+Robust statistics + RR,0.2,Shared,I28,9,4,4
+Robust statistics + RR,0.2,Shared,I29,731,671,783
+Robust statistics + RR,0.2,Shared,I30,663,659,756
+Robust statistics + RR,0.2,Shared,I31,1597,1243,1365
+Robust statistics + RR,0.2,Shared,I32,62,48,57
+Robust statistics + RR,0.2,Shared,I33,473,0,1
+Robust statistics + RR,0.2,Shared,I34,505,0,0
+Robust statistics + RR,0.2,Shared,I35,1174,452,458
+Robust statistics + RR,0.2,Shared,I36,2470,444,450
+Robust statistics + RR,0.2,Shared,I37,463,449,452
+Robust statistics + RR,0.2,Shared,I38,550,533,545
+Robust statistics + RR,0.2,Shared,I39,315,312,313
+Robust statistics + RR,0.2,Shared,I40,196,92,92
+Robust statistics + RR,0.2,Shared,I41,65,1,1
+Robust statistics + RR,0.2,Shared,I42,1928,1552,1554
+Robust statistics + RR,0.2,Shared,I43,1119,1115,1120
+Robust statistics + RR,0.2,Shared,I44,681,679,684
+Robust statistics + RR,0.2,Shared,I45,488,488,491
+Robust statistics + RR,0.2,Shared,I46,468,410,422
+Robust statistics + RR,0.2,Shared,I47,412,93,93
+Robust statistics + RR,0.2,Shared,I48,514,235,235
+Robust statistics + RR,0.2,Shared,I49,33,26,27
+Robust statistics + RR,0.2,Shared,I50,13,0,4
+Robust statistics + RR,0.2,Shared,I51,1058,802,803
+Robust statistics + RR,0.2,Shared,I52,137,137,137
+Robust statistics + RR,0.2,Shared,I53,1147,1107,1111
+Robust statistics + RR,0.2,Shared,I54,1539,14,22
+Robust statistics + RR,0.2,Shared,I55,1355,10,17
+Robust statistics + RR,0.2,Shared,I56,468,5,7
+Robust statistics + RR,0.2,Shared,I57,16,8,21
+Robust statistics + RR,0.2,Shared,I58,14,12,12
+Robust statistics + RR,0.2,Shared,I59,92,64,81
+Robust statistics + RR,0.2,Shared,I60,125,0,0
+Robust statistics + RR,0.2,Shared,I61,0,0,0
+Robust statistics + RR,0.2,Shared,I62,698,674,795
+Robust statistics + RR,0.2,Shared,I63,113,110,138
+Robust statistics + RR,0.2,Shared,I64,28,21,23
+Robust statistics + RR,0.2,Shared,I65,419,350,382
+Robust statistics + RR,0.2,Shared,I66,182,169,200
+Robust statistics + RR,0.2,Shared,I67,647,522,531
+Robust statistics + RR,0.2,Shared,I68,249,161,161
+Robust statistics + RR,0.2,Shared,I69,190,167,167
+Robust statistics + RR,0.2,Shared,I70,130,0,0
+Robust statistics + RR,0.2,Shared,I71,90,0,0
+Robust statistics + RR,0.2,Shared,I72,1149,386,386
+Robust statistics + RR,0.2,Shared,I73,1991,70,70
+Robust statistics + RR,0.2,Shared,I74,339,274,274
+Robust statistics + RR,0.2,Shared,I75,620,613,613
+Robust statistics + RR,0.2,Minimum coverage + shared,I01,933,323,344
+Robust statistics + RR,0.2,Minimum coverage + shared,I02,269,182,229
+Robust statistics + RR,0.2,Minimum coverage + shared,I03,254,122,125
+Robust statistics + RR,0.2,Minimum coverage + shared,I04,248,93,121
+Robust statistics + RR,0.2,Minimum coverage + shared,I05,210,194,247
+Robust statistics + RR,0.2,Minimum coverage + shared,I06,249,7,9
+Robust statistics + RR,0.2,Minimum coverage + shared,I07,271,1,1
+Robust statistics + RR,0.2,Minimum coverage + shared,I08,387,342,351
+Robust statistics + RR,0.2,Minimum coverage + shared,I09,300,41,41
+Robust statistics + RR,0.2,Minimum coverage + shared,I10,363,83,83
+Robust statistics + RR,0.2,Minimum coverage + shared,I11,211,4,4
+Robust statistics + RR,0.2,Minimum coverage + shared,I12,281,6,6
+Robust statistics + RR,0.2,Minimum coverage + shared,I13,230,230,230
+Robust statistics + RR,0.2,Minimum coverage + shared,I14,187,64,64
+Robust statistics + RR,0.2,Minimum coverage + shared,I15,264,3,3
+Robust statistics + RR,0.2,Minimum coverage + shared,I16,153,2,2
+Robust statistics + RR,0.2,Minimum coverage + shared,I17,161,21,27
+Robust statistics + RR,0.2,Minimum coverage + shared,I18,492,340,366
+Robust statistics + RR,0.2,Minimum coverage + shared,I19,804,775,850
+Robust statistics + RR,0.2,Minimum coverage + shared,I20,260,51,111
+Robust statistics + RR,0.2,Minimum coverage + shared,I21,219,8,8
+Robust statistics + RR,0.2,Minimum coverage + shared,I22,305,98,185
+Robust statistics + RR,0.2,Minimum coverage + shared,I23,221,13,13
+Robust statistics + RR,0.2,Minimum coverage + shared,I24,516,6,6
+Robust statistics + RR,0.2,Minimum coverage + shared,I25,172,4,5
+Robust statistics + RR,0.2,Minimum coverage + shared,I26,151,4,4
+Robust statistics + RR,0.2,Minimum coverage + shared,I27,760,720,720
+Robust statistics + RR,0.2,Minimum coverage + shared,I28,172,4,4
+Robust statistics + RR,0.2,Minimum coverage + shared,I29,660,618,783
+Robust statistics + RR,0.2,Minimum coverage + shared,I30,615,613,756
+Robust statistics + RR,0.2,Minimum coverage + shared,I31,1408,1175,1365
+Robust statistics + RR,0.2,Minimum coverage + shared,I32,163,57,57
+Robust statistics + RR,0.2,Minimum coverage + shared,I33,336,0,1
+Robust statistics + RR,0.2,Minimum coverage + shared,I34,493,0,0
+Robust statistics + RR,0.2,Minimum coverage + shared,I35,864,450,458
+Robust statistics + RR,0.2,Minimum coverage + shared,I36,1776,442,450
+Robust statistics + RR,0.2,Minimum coverage + shared,I37,450,449,452
+Robust statistics + RR,0.2,Minimum coverage + shared,I38,540,530,545
+Robust statistics + RR,0.2,Minimum coverage + shared,I39,313,312,313
+Robust statistics + RR,0.2,Minimum coverage + shared,I40,273,92,92
+Robust statistics + RR,0.2,Minimum coverage + shared,I41,164,1,1
+Robust statistics + RR,0.2,Minimum coverage + shared,I42,1664,1552,1554
+Robust statistics + RR,0.2,Minimum coverage + shared,I43,1119,1115,1120
+Robust statistics + RR,0.2,Minimum coverage + shared,I44,677,676,684
+Robust statistics + RR,0.2,Minimum coverage + shared,I45,487,487,491
+Robust statistics + RR,0.2,Minimum coverage + shared,I46,433,410,422
+Robust statistics + RR,0.2,Minimum coverage + shared,I47,333,92,93
+Robust statistics + RR,0.2,Minimum coverage + shared,I48,415,235,235
+Robust statistics + RR,0.2,Minimum coverage + shared,I49,215,26,27
+Robust statistics + RR,0.2,Minimum coverage + shared,I50,300,0,4
+Robust statistics + RR,0.2,Minimum coverage + shared,I51,947,802,803
+Robust statistics + RR,0.2,Minimum coverage + shared,I52,175,137,137
+Robust statistics + RR,0.2,Minimum coverage + shared,I53,1129,1107,1111
+Robust statistics + RR,0.2,Minimum coverage + shared,I54,1109,14,22
+Robust statistics + RR,0.2,Minimum coverage + shared,I55,686,10,17
+Robust statistics + RR,0.2,Minimum coverage + shared,I56,286,5,7
+Robust statistics + RR,0.2,Minimum coverage + shared,I57,97,8,21
+Robust statistics + RR,0.2,Minimum coverage + shared,I58,233,12,12
+Robust statistics + RR,0.2,Minimum coverage + shared,I59,215,74,81
+Robust statistics + RR,0.2,Minimum coverage + shared,I60,248,0,0
+Robust statistics + RR,0.2,Minimum coverage + shared,I61,146,0,0
+Robust statistics + RR,0.2,Minimum coverage + shared,I62,504,490,795
+Robust statistics + RR,0.2,Minimum coverage + shared,I63,199,126,138
+Robust statistics + RR,0.2,Minimum coverage + shared,I64,192,22,23
+Robust statistics + RR,0.2,Minimum coverage + shared,I65,374,345,382
+Robust statistics + RR,0.2,Minimum coverage + shared,I66,232,170,200
+Robust statistics + RR,0.2,Minimum coverage + shared,I67,555,522,531
+Robust statistics + RR,0.2,Minimum coverage + shared,I68,266,161,161
+Robust statistics + RR,0.2,Minimum coverage + shared,I69,218,167,167
+Robust statistics + RR,0.2,Minimum coverage + shared,I70,167,0,0
+Robust statistics + RR,0.2,Minimum coverage + shared,I71,167,0,0
+Robust statistics + RR,0.2,Minimum coverage + shared,I72,1038,385,386
+Robust statistics + RR,0.2,Minimum coverage + shared,I73,1965,70,70
+Robust statistics + RR,0.2,Minimum coverage + shared,I74,323,272,274
+Robust statistics + RR,0.2,Minimum coverage + shared,I75,618,613,613
+Robust statistics + RR + L3,0.05,Per-record,I01,149,70,344
+Robust statistics + RR + L3,0.05,Per-record,I02,135,109,229
+Robust statistics + RR + L3,0.05,Per-record,I03,127,109,125
+Robust statistics + RR + L3,0.05,Per-record,I04,124,84,121
+Robust statistics + RR + L3,0.05,Per-record,I05,79,78,247
+Robust statistics + RR + L3,0.05,Per-record,I06,125,7,9
+Robust statistics + RR + L3,0.05,Per-record,I07,136,1,1
+Robust statistics + RR + L3,0.05,Per-record,I08,107,107,351
+Robust statistics + RR + L3,0.05,Per-record,I09,150,41,41
+Robust statistics + RR + L3,0.05,Per-record,I10,182,83,83
+Robust statistics + RR + L3,0.05,Per-record,I11,106,4,4
+Robust statistics + RR + L3,0.05,Per-record,I12,141,6,6
+Robust statistics + RR + L3,0.05,Per-record,I13,102,102,230
+Robust statistics + RR + L3,0.05,Per-record,I14,94,64,64
+Robust statistics + RR + L3,0.05,Per-record,I15,132,3,3
+Robust statistics + RR + L3,0.05,Per-record,I16,77,2,2
+Robust statistics + RR + L3,0.05,Per-record,I17,81,18,27
+Robust statistics + RR + L3,0.05,Per-record,I18,155,153,366
+Robust statistics + RR + L3,0.05,Per-record,I19,101,101,850
+Robust statistics + RR + L3,0.05,Per-record,I20,130,45,111
+Robust statistics + RR + L3,0.05,Per-record,I21,110,8,8
+Robust statistics + RR + L3,0.05,Per-record,I22,153,92,185
+Robust statistics + RR + L3,0.05,Per-record,I23,111,13,13
+Robust statistics + RR + L3,0.05,Per-record,I24,129,6,6
+Robust statistics + RR + L3,0.05,Per-record,I25,86,4,5
+Robust statistics + RR + L3,0.05,Per-record,I26,76,4,4
+Robust statistics + RR + L3,0.05,Per-record,I27,131,131,720
+Robust statistics + RR + L3,0.05,Per-record,I28,86,4,4
+Robust statistics + RR + L3,0.05,Per-record,I29,132,125,783
+Robust statistics + RR + L3,0.05,Per-record,I30,123,122,756
+Robust statistics + RR + L3,0.05,Per-record,I31,160,159,1365
+Robust statistics + RR + L3,0.05,Per-record,I32,82,56,57
+Robust statistics + RR + L3,0.05,Per-record,I33,92,0,1
+Robust statistics + RR + L3,0.05,Per-record,I34,98,0,0
+Robust statistics + RR + L3,0.05,Per-record,I35,184,184,458
+Robust statistics + RR + L3,0.05,Per-record,I36,196,196,450
+Robust statistics + RR + L3,0.05,Per-record,I37,124,124,452
+Robust statistics + RR + L3,0.05,Per-record,I38,135,135,545
+Robust statistics + RR + L3,0.05,Per-record,I39,89,89,313
+Robust statistics + RR + L3,0.05,Per-record,I40,137,92,92
+Robust statistics + RR + L3,0.05,Per-record,I41,82,1,1
+Robust statistics + RR + L3,0.05,Per-record,I42,156,156,1554
+Robust statistics + RR + L3,0.05,Per-record,I43,111,111,1120
+Robust statistics + RR + L3,0.05,Per-record,I44,125,125,684
+Robust statistics + RR + L3,0.05,Per-record,I45,97,97,491
+Robust statistics + RR + L3,0.05,Per-record,I46,133,133,422
+Robust statistics + RR + L3,0.05,Per-record,I47,98,70,93
+Robust statistics + RR + L3,0.05,Per-record,I48,118,118,235
+Robust statistics + RR + L3,0.05,Per-record,I49,108,26,27
+Robust statistics + RR + L3,0.05,Per-record,I50,150,0,4
+Robust statistics + RR + L3,0.05,Per-record,I51,139,139,803
+Robust statistics + RR + L3,0.05,Per-record,I52,88,88,137
+Robust statistics + RR + L3,0.05,Per-record,I53,114,113,1111
+Robust statistics + RR + L3,0.05,Per-record,I54,129,12,22
+Robust statistics + RR + L3,0.05,Per-record,I55,108,10,17
+Robust statistics + RR + L3,0.05,Per-record,I56,86,5,7
+Robust statistics + RR + L3,0.05,Per-record,I57,49,8,21
+Robust statistics + RR + L3,0.05,Per-record,I58,117,12,12
+Robust statistics + RR + L3,0.05,Per-record,I59,108,72,81
+Robust statistics + RR + L3,0.05,Per-record,I60,124,0,0
+Robust statistics + RR + L3,0.05,Per-record,I61,73,0,0
+Robust statistics + RR + L3,0.05,Per-record,I62,114,112,795
+Robust statistics + RR + L3,0.05,Per-record,I63,100,99,138
+Robust statistics + RR + L3,0.05,Per-record,I64,96,22,23
+Robust statistics + RR + L3,0.05,Per-record,I65,132,132,382
+Robust statistics + RR + L3,0.05,Per-record,I66,116,116,200
+Robust statistics + RR + L3,0.05,Per-record,I67,149,148,531
+Robust statistics + RR + L3,0.05,Per-record,I68,133,133,161
+Robust statistics + RR + L3,0.05,Per-record,I69,109,109,167
+Robust statistics + RR + L3,0.05,Per-record,I70,84,0,0
+Robust statistics + RR + L3,0.05,Per-record,I71,84,0,0
+Robust statistics + RR + L3,0.05,Per-record,I72,114,108,386
+Robust statistics + RR + L3,0.05,Per-record,I73,100,57,70
+Robust statistics + RR + L3,0.05,Per-record,I74,121,121,274
+Robust statistics + RR + L3,0.05,Per-record,I75,106,106,613
+Robust statistics + RR + L3,0.05,Shared,I01,132,61,344
+Robust statistics + RR + L3,0.05,Shared,I02,13,8,229
+Robust statistics + RR + L3,0.05,Shared,I03,0,0,125
+Robust statistics + RR + L3,0.05,Shared,I04,5,4,121
+Robust statistics + RR + L3,0.05,Shared,I05,62,61,247
+Robust statistics + RR + L3,0.05,Shared,I06,7,7,9
+Robust statistics + RR + L3,0.05,Shared,I07,1,1,1
+Robust statistics + RR + L3,0.05,Shared,I08,221,221,351
+Robust statistics + RR + L3,0.05,Shared,I09,37,37,41
+Robust statistics + RR + L3,0.05,Shared,I10,78,78,83
+Robust statistics + RR + L3,0.05,Shared,I11,4,4,4
+Robust statistics + RR + L3,0.05,Shared,I12,0,0,6
+Robust statistics + RR + L3,0.05,Shared,I13,7,7,230
+Robust statistics + RR + L3,0.05,Shared,I14,0,0,64
+Robust statistics + RR + L3,0.05,Shared,I15,1,1,3
+Robust statistics + RR + L3,0.05,Shared,I16,1,1,2
+Robust statistics + RR + L3,0.05,Shared,I17,0,0,27
+Robust statistics + RR + L3,0.05,Shared,I18,93,93,366
+Robust statistics + RR + L3,0.05,Shared,I19,26,26,850
+Robust statistics + RR + L3,0.05,Shared,I20,9,9,111
+Robust statistics + RR + L3,0.05,Shared,I21,4,4,8
+Robust statistics + RR + L3,0.05,Shared,I22,37,37,185
+Robust statistics + RR + L3,0.05,Shared,I23,12,12,13
+Robust statistics + RR + L3,0.05,Shared,I24,5,5,6
+Robust statistics + RR + L3,0.05,Shared,I25,0,0,5
+Robust statistics + RR + L3,0.05,Shared,I26,0,0,4
+Robust statistics + RR + L3,0.05,Shared,I27,717,717,720
+Robust statistics + RR + L3,0.05,Shared,I28,5,4,4
+Robust statistics + RR + L3,0.05,Shared,I29,40,39,783
+Robust statistics + RR + L3,0.05,Shared,I30,61,61,756
+Robust statistics + RR + L3,0.05,Shared,I31,115,114,1365
+Robust statistics + RR + L3,0.05,Shared,I32,8,8,57
+Robust statistics + RR + L3,0.05,Shared,I33,1,0,1
+Robust statistics + RR + L3,0.05,Shared,I34,0,0,0
+Robust statistics + RR + L3,0.05,Shared,I35,195,195,458
+Robust statistics + RR + L3,0.05,Shared,I36,148,148,450
+Robust statistics + RR + L3,0.05,Shared,I37,373,373,452
+Robust statistics + RR + L3,0.05,Shared,I38,265,265,545
+Robust statistics + RR + L3,0.05,Shared,I39,122,122,313
+Robust statistics + RR + L3,0.05,Shared,I40,97,90,92
+Robust statistics + RR + L3,0.05,Shared,I41,0,0,1
+Robust statistics + RR + L3,0.05,Shared,I42,293,293,1554
+Robust statistics + RR + L3,0.05,Shared,I43,146,146,1120
+Robust statistics + RR + L3,0.05,Shared,I44,579,579,684
+Robust statistics + RR + L3,0.05,Shared,I45,474,474,491
+Robust statistics + RR + L3,0.05,Shared,I46,293,291,422
+Robust statistics + RR + L3,0.05,Shared,I47,37,36,93
+Robust statistics + RR + L3,0.05,Shared,I48,185,185,235
+Robust statistics + RR + L3,0.05,Shared,I49,26,26,27
+Robust statistics + RR + L3,0.05,Shared,I50,0,0,4
+Robust statistics + RR + L3,0.05,Shared,I51,721,721,803
+Robust statistics + RR + L3,0.05,Shared,I52,54,54,137
+Robust statistics + RR + L3,0.05,Shared,I53,722,721,1111
+Robust statistics + RR + L3,0.05,Shared,I54,44,10,22
+Robust statistics + RR + L3,0.05,Shared,I55,7,5,17
+Robust statistics + RR + L3,0.05,Shared,I56,20,4,7
+Robust statistics + RR + L3,0.05,Shared,I57,7,7,21
+Robust statistics + RR + L3,0.05,Shared,I58,8,8,12
+Robust statistics + RR + L3,0.05,Shared,I59,2,1,81
+Robust statistics + RR + L3,0.05,Shared,I60,0,0,0
+Robust statistics + RR + L3,0.05,Shared,I61,0,0,0
+Robust statistics + RR + L3,0.05,Shared,I62,11,11,795
+Robust statistics + RR + L3,0.05,Shared,I63,71,71,138
+Robust statistics + RR + L3,0.05,Shared,I64,16,16,23
+Robust statistics + RR + L3,0.05,Shared,I65,227,227,382
+Robust statistics + RR + L3,0.05,Shared,I66,94,94,200
+Robust statistics + RR + L3,0.05,Shared,I67,366,365,531
+Robust statistics + RR + L3,0.05,Shared,I68,163,161,161
+Robust statistics + RR + L3,0.05,Shared,I69,165,165,167
+Robust statistics + RR + L3,0.05,Shared,I70,2,0,0
+Robust statistics + RR + L3,0.05,Shared,I71,0,0,0
+Robust statistics + RR + L3,0.05,Shared,I72,256,240,386
+Robust statistics + RR + L3,0.05,Shared,I73,86,48,70
+Robust statistics + RR + L3,0.05,Shared,I74,187,186,274
+Robust statistics + RR + L3,0.05,Shared,I75,574,574,613
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I01,75,34,344
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I02,68,55,229
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I03,64,64,125
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I04,62,57,121
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I05,47,47,247
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I06,63,7,9
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I07,68,1,1
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I08,212,212,351
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I09,75,40,41
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I10,91,83,83
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I11,53,4,4
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I12,71,6,6
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I13,51,51,230
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I14,47,45,64
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I15,66,3,3
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I16,39,2,2
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I17,41,10,27
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I18,78,78,366
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I19,51,51,850
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I20,65,43,111
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I21,55,8,8
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I22,77,77,185
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I23,56,13,13
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I24,65,6,6
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I25,43,4,5
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I26,38,3,4
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I27,708,708,720
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I28,43,4,4
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I29,66,64,783
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I30,62,62,756
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I31,80,79,1365
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I32,41,36,57
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I33,46,0,1
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I34,49,0,0
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I35,140,140,458
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I36,98,98,450
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I37,339,339,452
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I38,163,163,545
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I39,47,47,313
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I40,92,90,92
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I41,41,1,1
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I42,88,88,1554
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I43,58,58,1120
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I44,493,493,684
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I45,456,456,491
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I46,203,203,422
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I47,49,43,93
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I48,126,126,235
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I49,54,26,27
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I50,75,0,4
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I51,414,414,803
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I52,44,44,137
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I53,503,502,1111
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I54,65,10,22
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I55,54,10,17
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I56,43,4,7
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I57,25,8,21
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I58,59,12,12
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I59,54,43,81
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I60,62,0,0
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I61,37,0,0
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I62,57,57,795
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I63,54,54,138
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I64,48,22,23
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I65,153,153,382
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I66,70,70,200
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I67,217,216,531
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I68,160,160,161
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I69,165,165,167
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I70,42,0,0
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I71,42,0,0
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I72,238,226,386
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I73,81,45,70
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I74,160,160,274
+Robust statistics + RR + L3,0.05,Minimum coverage + shared,I75,553,553,613
+Robust statistics + RR + L3,0.1,Per-record,I01,297,133,344
+Robust statistics + RR + L3,0.1,Per-record,I02,269,194,229
+Robust statistics + RR + L3,0.1,Per-record,I03,254,124,125
+Robust statistics + RR + L3,0.1,Per-record,I04,248,93,121
+Robust statistics + RR + L3,0.1,Per-record,I05,157,149,247
+Robust statistics + RR + L3,0.1,Per-record,I06,249,7,9
+Robust statistics + RR + L3,0.1,Per-record,I07,271,1,1
+Robust statistics + RR + L3,0.1,Per-record,I08,214,214,351
+Robust statistics + RR + L3,0.1,Per-record,I09,300,41,41
+Robust statistics + RR + L3,0.1,Per-record,I10,363,83,83
+Robust statistics + RR + L3,0.1,Per-record,I11,211,4,4
+Robust statistics + RR + L3,0.1,Per-record,I12,281,6,6
+Robust statistics + RR + L3,0.1,Per-record,I13,203,203,230
+Robust statistics + RR + L3,0.1,Per-record,I14,187,64,64
+Robust statistics + RR + L3,0.1,Per-record,I15,264,3,3
+Robust statistics + RR + L3,0.1,Per-record,I16,153,2,2
+Robust statistics + RR + L3,0.1,Per-record,I17,161,21,27
+Robust statistics + RR + L3,0.1,Per-record,I18,309,284,366
+Robust statistics + RR + L3,0.1,Per-record,I19,202,202,850
+Robust statistics + RR + L3,0.1,Per-record,I20,260,51,111
+Robust statistics + RR + L3,0.1,Per-record,I21,219,8,8
+Robust statistics + RR + L3,0.1,Per-record,I22,305,98,185
+Robust statistics + RR + L3,0.1,Per-record,I23,221,13,13
+Robust statistics + RR + L3,0.1,Per-record,I24,257,6,6
+Robust statistics + RR + L3,0.1,Per-record,I25,172,4,5
+Robust statistics + RR + L3,0.1,Per-record,I26,151,4,4
+Robust statistics + RR + L3,0.1,Per-record,I27,261,261,720
+Robust statistics + RR + L3,0.1,Per-record,I28,172,4,4
+Robust statistics + RR + L3,0.1,Per-record,I29,264,251,783
+Robust statistics + RR + L3,0.1,Per-record,I30,246,245,756
+Robust statistics + RR + L3,0.1,Per-record,I31,319,316,1365
+Robust statistics + RR + L3,0.1,Per-record,I32,163,57,57
+Robust statistics + RR + L3,0.1,Per-record,I33,184,0,1
+Robust statistics + RR + L3,0.1,Per-record,I34,195,0,0
+Robust statistics + RR + L3,0.1,Per-record,I35,368,365,458
+Robust statistics + RR + L3,0.1,Per-record,I36,391,374,450
+Robust statistics + RR + L3,0.1,Per-record,I37,247,247,452
+Robust statistics + RR + L3,0.1,Per-record,I38,270,270,545
+Robust statistics + RR + L3,0.1,Per-record,I39,178,178,313
+Robust statistics + RR + L3,0.1,Per-record,I40,273,92,92
+Robust statistics + RR + L3,0.1,Per-record,I41,164,1,1
+Robust statistics + RR + L3,0.1,Per-record,I42,311,311,1554
+Robust statistics + RR + L3,0.1,Per-record,I43,221,221,1120
+Robust statistics + RR + L3,0.1,Per-record,I44,250,250,684
+Robust statistics + RR + L3,0.1,Per-record,I45,193,193,491
+Robust statistics + RR + L3,0.1,Per-record,I46,266,264,422
+Robust statistics + RR + L3,0.1,Per-record,I47,196,92,93
+Robust statistics + RR + L3,0.1,Per-record,I48,236,233,235
+Robust statistics + RR + L3,0.1,Per-record,I49,215,26,27
+Robust statistics + RR + L3,0.1,Per-record,I50,300,0,4
+Robust statistics + RR + L3,0.1,Per-record,I51,278,278,803
+Robust statistics + RR + L3,0.1,Per-record,I52,175,137,137
+Robust statistics + RR + L3,0.1,Per-record,I53,227,226,1111
+Robust statistics + RR + L3,0.1,Per-record,I54,258,14,22
+Robust statistics + RR + L3,0.1,Per-record,I55,216,10,17
+Robust statistics + RR + L3,0.1,Per-record,I56,171,5,7
+Robust statistics + RR + L3,0.1,Per-record,I57,97,8,21
+Robust statistics + RR + L3,0.1,Per-record,I58,233,12,12
+Robust statistics + RR + L3,0.1,Per-record,I59,215,74,81
+Robust statistics + RR + L3,0.1,Per-record,I60,248,0,0
+Robust statistics + RR + L3,0.1,Per-record,I61,146,0,0
+Robust statistics + RR + L3,0.1,Per-record,I62,227,223,795
+Robust statistics + RR + L3,0.1,Per-record,I63,199,126,138
+Robust statistics + RR + L3,0.1,Per-record,I64,192,22,23
+Robust statistics + RR + L3,0.1,Per-record,I65,264,264,382
+Robust statistics + RR + L3,0.1,Per-record,I66,232,170,200
+Robust statistics + RR + L3,0.1,Per-record,I67,298,297,531
+Robust statistics + RR + L3,0.1,Per-record,I68,266,161,161
+Robust statistics + RR + L3,0.1,Per-record,I69,218,167,167
+Robust statistics + RR + L3,0.1,Per-record,I70,167,0,0
+Robust statistics + RR + L3,0.1,Per-record,I71,167,0,0
+Robust statistics + RR + L3,0.1,Per-record,I72,227,217,386
+Robust statistics + RR + L3,0.1,Per-record,I73,200,63,70
+Robust statistics + RR + L3,0.1,Per-record,I74,241,227,274
+Robust statistics + RR + L3,0.1,Per-record,I75,211,211,613
+Robust statistics + RR + L3,0.1,Shared,I01,636,284,344
+Robust statistics + RR + L3,0.1,Shared,I02,93,77,229
+Robust statistics + RR + L3,0.1,Shared,I03,49,49,125
+Robust statistics + RR + L3,0.1,Shared,I04,20,18,121
+Robust statistics + RR + L3,0.1,Shared,I05,139,133,247
+Robust statistics + RR + L3,0.1,Shared,I06,8,7,9
+Robust statistics + RR + L3,0.1,Shared,I07,3,1,1
+Robust statistics + RR + L3,0.1,Shared,I08,309,294,351
+Robust statistics + RR + L3,0.1,Shared,I09,42,40,41
+Robust statistics + RR + L3,0.1,Shared,I10,105,83,83
+Robust statistics + RR + L3,0.1,Shared,I11,4,4,4
+Robust statistics + RR + L3,0.1,Shared,I12,4,4,6
+Robust statistics + RR + L3,0.1,Shared,I13,180,180,230
+Robust statistics + RR + L3,0.1,Shared,I14,4,2,64
+Robust statistics + RR + L3,0.1,Shared,I15,3,2,3
+Robust statistics + RR + L3,0.1,Shared,I16,4,2,2
+Robust statistics + RR + L3,0.1,Shared,I17,3,3,27
+Robust statistics + RR + L3,0.1,Shared,I18,305,283,366
+Robust statistics + RR + L3,0.1,Shared,I19,415,412,850
+Robust statistics + RR + L3,0.1,Shared,I20,40,38,111
+Robust statistics + RR + L3,0.1,Shared,I21,6,6,8
+Robust statistics + RR + L3,0.1,Shared,I22,85,84,185
+Robust statistics + RR + L3,0.1,Shared,I23,15,13,13
+Robust statistics + RR + L3,0.1,Shared,I24,29,6,6
+Robust statistics + RR + L3,0.1,Shared,I25,0,0,5
+Robust statistics + RR + L3,0.1,Shared,I26,0,0,4
+Robust statistics + RR + L3,0.1,Shared,I27,722,720,720
+Robust statistics + RR + L3,0.1,Shared,I28,6,4,4
+Robust statistics + RR + L3,0.1,Shared,I29,281,268,783
+Robust statistics + RR + L3,0.1,Shared,I30,239,238,756
+Robust statistics + RR + L3,0.1,Shared,I31,718,699,1365
+Robust statistics + RR + L3,0.1,Shared,I32,26,25,57
+Robust statistics + RR + L3,0.1,Shared,I33,16,0,1
+Robust statistics + RR + L3,0.1,Shared,I34,39,0,0
+Robust statistics + RR + L3,0.1,Shared,I35,411,402,458
+Robust statistics + RR + L3,0.1,Shared,I36,449,405,450
+Robust statistics + RR + L3,0.1,Shared,I37,443,443,452
+Robust statistics + RR + L3,0.1,Shared,I38,472,468,545
+Robust statistics + RR + L3,0.1,Shared,I39,307,307,313
+Robust statistics + RR + L3,0.1,Shared,I40,117,91,92
+Robust statistics + RR + L3,0.1,Shared,I41,1,0,1
+Robust statistics + RR + L3,0.1,Shared,I42,1390,1384,1554
+Robust statistics + RR + L3,0.1,Shared,I43,1100,1096,1120
+Robust statistics + RR + L3,0.1,Shared,I44,673,673,684
+Robust statistics + RR + L3,0.1,Shared,I45,486,486,491
+Robust statistics + RR + L3,0.1,Shared,I46,409,402,422
+Robust statistics + RR + L3,0.1,Shared,I47,136,89,93
+Robust statistics + RR + L3,0.1,Shared,I48,268,234,235
+Robust statistics + RR + L3,0.1,Shared,I49,26,26,27
+Robust statistics + RR + L3,0.1,Shared,I50,2,0,4
+Robust statistics + RR + L3,0.1,Shared,I51,803,802,803
+Robust statistics + RR + L3,0.1,Shared,I52,137,137,137
+Robust statistics + RR + L3,0.1,Shared,I53,1112,1104,1111
+Robust statistics + RR + L3,0.1,Shared,I54,426,14,22
+Robust statistics + RR + L3,0.1,Shared,I55,61,10,17
+Robust statistics + RR + L3,0.1,Shared,I56,107,5,7
+Robust statistics + RR + L3,0.1,Shared,I57,11,8,21
+Robust statistics + RR + L3,0.1,Shared,I58,12,11,12
+Robust statistics + RR + L3,0.1,Shared,I59,24,17,81
+Robust statistics + RR + L3,0.1,Shared,I60,4,0,0
+Robust statistics + RR + L3,0.1,Shared,I61,0,0,0
+Robust statistics + RR + L3,0.1,Shared,I62,227,223,795
+Robust statistics + RR + L3,0.1,Shared,I63,103,102,138
+Robust statistics + RR + L3,0.1,Shared,I64,19,19,23
+Robust statistics + RR + L3,0.1,Shared,I65,327,324,382
+Robust statistics + RR + L3,0.1,Shared,I66,166,164,200
+Robust statistics + RR + L3,0.1,Shared,I67,522,516,531
+Robust statistics + RR + L3,0.1,Shared,I68,174,161,161
+Robust statistics + RR + L3,0.1,Shared,I69,172,167,167
+Robust statistics + RR + L3,0.1,Shared,I70,124,0,0
+Robust statistics + RR + L3,0.1,Shared,I71,9,0,0
+Robust statistics + RR + L3,0.1,Shared,I72,567,373,386
+Robust statistics + RR + L3,0.1,Shared,I73,215,65,70
+Robust statistics + RR + L3,0.1,Shared,I74,276,246,274
+Robust statistics + RR + L3,0.1,Shared,I75,598,598,613
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I01,394,183,344
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I02,135,109,229
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I03,127,109,125
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I04,124,84,121
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I05,96,95,247
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I06,125,7,9
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I07,136,1,1
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I08,262,259,351
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I09,150,41,41
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I10,182,83,83
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I11,106,4,4
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I12,141,6,6
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I13,102,102,230
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I14,94,64,64
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I15,132,3,3
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I16,77,2,2
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I17,81,18,27
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I18,229,223,366
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I19,179,179,850
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I20,130,45,111
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I21,110,8,8
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I22,153,92,185
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I23,111,13,13
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I24,129,6,6
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I25,86,4,5
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I26,76,4,4
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I27,722,720,720
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I28,86,4,4
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I29,132,125,783
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I30,129,128,756
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I31,357,354,1365
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I32,82,56,57
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I33,92,0,1
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I34,98,0,0
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I35,286,286,458
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I36,285,285,450
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I37,430,430,452
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I38,404,402,545
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I39,282,282,313
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I40,137,92,92
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I41,82,1,1
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I42,1046,1044,1554
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I43,1071,1069,1120
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I44,658,658,684
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I45,481,481,491
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I46,384,382,422
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I47,98,70,93
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I48,231,230,235
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I49,108,26,27
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I50,150,0,4
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I51,792,791,803
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I52,137,137,137
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I53,1102,1098,1111
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I54,183,13,22
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I55,108,10,17
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I56,86,5,7
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I57,49,8,21
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I58,117,12,12
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I59,108,72,81
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I60,124,0,0
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I61,73,0,0
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I62,114,112,795
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I63,100,99,138
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I64,96,22,23
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I65,294,294,382
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I66,141,141,200
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I67,477,476,531
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I68,166,161,161
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I69,170,167,167
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I70,84,0,0
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I71,84,0,0
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I72,390,343,386
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I73,130,60,70
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I74,224,217,274
+Robust statistics + RR + L3,0.1,Minimum coverage + shared,I75,587,587,613
+Robust statistics + RR + L3,0.2,Per-record,I01,594,265,344
+Robust statistics + RR + L3,0.2,Per-record,I02,537,229,229
+Robust statistics + RR + L3,0.2,Per-record,I03,507,124,125
+Robust statistics + RR + L3,0.2,Per-record,I04,496,103,121
+Robust statistics + RR + L3,0.2,Per-record,I05,313,234,247
+Robust statistics + RR + L3,0.2,Per-record,I06,498,7,9
+Robust statistics + RR + L3,0.2,Per-record,I07,541,1,1
+Robust statistics + RR + L3,0.2,Per-record,I08,428,350,351
+Robust statistics + RR + L3,0.2,Per-record,I09,600,41,41
+Robust statistics + RR + L3,0.2,Per-record,I10,726,83,83
+Robust statistics + RR + L3,0.2,Per-record,I11,421,4,4
+Robust statistics + RR + L3,0.2,Per-record,I12,562,6,6
+Robust statistics + RR + L3,0.2,Per-record,I13,405,230,230
+Robust statistics + RR + L3,0.2,Per-record,I14,374,64,64
+Robust statistics + RR + L3,0.2,Per-record,I15,527,3,3
+Robust statistics + RR + L3,0.2,Per-record,I16,306,2,2
+Robust statistics + RR + L3,0.2,Per-record,I17,322,21,27
+Robust statistics + RR + L3,0.2,Per-record,I18,618,362,366
+Robust statistics + RR + L3,0.2,Per-record,I19,403,401,850
+Robust statistics + RR + L3,0.2,Per-record,I20,519,51,111
+Robust statistics + RR + L3,0.2,Per-record,I21,437,8,8
+Robust statistics + RR + L3,0.2,Per-record,I22,609,102,185
+Robust statistics + RR + L3,0.2,Per-record,I23,441,13,13
+Robust statistics + RR + L3,0.2,Per-record,I24,514,6,6
+Robust statistics + RR + L3,0.2,Per-record,I25,343,4,5
+Robust statistics + RR + L3,0.2,Per-record,I26,302,4,4
+Robust statistics + RR + L3,0.2,Per-record,I27,522,522,720
+Robust statistics + RR + L3,0.2,Per-record,I28,344,4,4
+Robust statistics + RR + L3,0.2,Per-record,I29,527,507,783
+Robust statistics + RR + L3,0.2,Per-record,I30,491,490,756
+Robust statistics + RR + L3,0.2,Per-record,I31,637,621,1365
+Robust statistics + RR + L3,0.2,Per-record,I32,325,57,57
+Robust statistics + RR + L3,0.2,Per-record,I33,367,0,1
+Robust statistics + RR + L3,0.2,Per-record,I34,390,0,0
+Robust statistics + RR + L3,0.2,Per-record,I35,735,450,458
+Robust statistics + RR + L3,0.2,Per-record,I36,782,435,450
+Robust statistics + RR + L3,0.2,Per-record,I37,493,451,452
+Robust statistics + RR + L3,0.2,Per-record,I38,539,529,545
+Robust statistics + RR + L3,0.2,Per-record,I39,355,312,313
+Robust statistics + RR + L3,0.2,Per-record,I40,545,92,92
+Robust statistics + RR + L3,0.2,Per-record,I41,327,1,1
+Robust statistics + RR + L3,0.2,Per-record,I42,622,622,1554
+Robust statistics + RR + L3,0.2,Per-record,I43,442,442,1120
+Robust statistics + RR + L3,0.2,Per-record,I44,499,499,684
+Robust statistics + RR + L3,0.2,Per-record,I45,386,386,491
+Robust statistics + RR + L3,0.2,Per-record,I46,532,413,422
+Robust statistics + RR + L3,0.2,Per-record,I47,391,92,93
+Robust statistics + RR + L3,0.2,Per-record,I48,472,235,235
+Robust statistics + RR + L3,0.2,Per-record,I49,430,26,27
+Robust statistics + RR + L3,0.2,Per-record,I50,599,0,4
+Robust statistics + RR + L3,0.2,Per-record,I51,556,556,803
+Robust statistics + RR + L3,0.2,Per-record,I52,350,137,137
+Robust statistics + RR + L3,0.2,Per-record,I53,454,453,1111
+Robust statistics + RR + L3,0.2,Per-record,I54,516,14,22
+Robust statistics + RR + L3,0.2,Per-record,I55,432,10,17
+Robust statistics + RR + L3,0.2,Per-record,I56,341,5,7
+Robust statistics + RR + L3,0.2,Per-record,I57,194,8,21
+Robust statistics + RR + L3,0.2,Per-record,I58,465,12,12
+Robust statistics + RR + L3,0.2,Per-record,I59,430,74,81
+Robust statistics + RR + L3,0.2,Per-record,I60,495,0,0
+Robust statistics + RR + L3,0.2,Per-record,I61,291,0,0
+Robust statistics + RR + L3,0.2,Per-record,I62,453,445,795
+Robust statistics + RR + L3,0.2,Per-record,I63,397,126,138
+Robust statistics + RR + L3,0.2,Per-record,I64,383,22,23
+Robust statistics + RR + L3,0.2,Per-record,I65,528,356,382
+Robust statistics + RR + L3,0.2,Per-record,I66,464,172,200
+Robust statistics + RR + L3,0.2,Per-record,I67,595,522,531
+Robust statistics + RR + L3,0.2,Per-record,I68,532,161,161
+Robust statistics + RR + L3,0.2,Per-record,I69,436,167,167
+Robust statistics + RR + L3,0.2,Per-record,I70,334,0,0
+Robust statistics + RR + L3,0.2,Per-record,I71,334,0,0
+Robust statistics + RR + L3,0.2,Per-record,I72,453,356,386
+Robust statistics + RR + L3,0.2,Per-record,I73,399,67,70
+Robust statistics + RR + L3,0.2,Per-record,I74,482,274,274
+Robust statistics + RR + L3,0.2,Per-record,I75,421,421,613
+Robust statistics + RR + L3,0.2,Shared,I01,1070,327,344
+Robust statistics + RR + L3,0.2,Shared,I02,334,209,229
+Robust statistics + RR + L3,0.2,Shared,I03,131,111,125
+Robust statistics + RR + L3,0.2,Shared,I04,123,84,121
+Robust statistics + RR + L3,0.2,Shared,I05,242,216,247
+Robust statistics + RR + L3,0.2,Shared,I06,48,7,9
+Robust statistics + RR + L3,0.2,Shared,I07,36,1,1
+Robust statistics + RR + L3,0.2,Shared,I08,400,347,351
+Robust statistics + RR + L3,0.2,Shared,I09,73,40,41
+Robust statistics + RR + L3,0.2,Shared,I10,277,83,83
+Robust statistics + RR + L3,0.2,Shared,I11,12,4,4
+Robust statistics + RR + L3,0.2,Shared,I12,21,6,6
+Robust statistics + RR + L3,0.2,Shared,I13,231,230,230
+Robust statistics + RR + L3,0.2,Shared,I14,67,64,64
+Robust statistics + RR + L3,0.2,Shared,I15,4,3,3
+Robust statistics + RR + L3,0.2,Shared,I16,40,2,2
+Robust statistics + RR + L3,0.2,Shared,I17,32,10,27
+Robust statistics + RR + L3,0.2,Shared,I18,584,359,366
+Robust statistics + RR + L3,0.2,Shared,I19,843,795,850
+Robust statistics + RR + L3,0.2,Shared,I20,158,47,111
+Robust statistics + RR + L3,0.2,Shared,I21,19,7,8
+Robust statistics + RR + L3,0.2,Shared,I22,224,95,185
+Robust statistics + RR + L3,0.2,Shared,I23,96,13,13
+Robust statistics + RR + L3,0.2,Shared,I24,952,6,6
+Robust statistics + RR + L3,0.2,Shared,I25,9,1,5
+Robust statistics + RR + L3,0.2,Shared,I26,4,1,4
+Robust statistics + RR + L3,0.2,Shared,I27,773,720,720
+Robust statistics + RR + L3,0.2,Shared,I28,10,4,4
+Robust statistics + RR + L3,0.2,Shared,I29,740,683,783
+Robust statistics + RR + L3,0.2,Shared,I30,651,650,756
+Robust statistics + RR + L3,0.2,Shared,I31,1664,1236,1365
+Robust statistics + RR + L3,0.2,Shared,I32,63,48,57
+Robust statistics + RR + L3,0.2,Shared,I33,524,0,1
+Robust statistics + RR + L3,0.2,Shared,I34,509,0,0
+Robust statistics + RR + L3,0.2,Shared,I35,1132,453,458
+Robust statistics + RR + L3,0.2,Shared,I36,2193,445,450
+Robust statistics + RR + L3,0.2,Shared,I37,455,449,452
+Robust statistics + RR + L3,0.2,Shared,I38,589,534,545
+Robust statistics + RR + L3,0.2,Shared,I39,316,312,313
+Robust statistics + RR + L3,0.2,Shared,I40,249,92,92
+Robust statistics + RR + L3,0.2,Shared,I41,127,1,1
+Robust statistics + RR + L3,0.2,Shared,I42,1782,1553,1554
+Robust statistics + RR + L3,0.2,Shared,I43,1119,1115,1120
+Robust statistics + RR + L3,0.2,Shared,I44,679,678,684
+Robust statistics + RR + L3,0.2,Shared,I45,488,488,491
+Robust statistics + RR + L3,0.2,Shared,I46,521,412,422
+Robust statistics + RR + L3,0.2,Shared,I47,422,92,93
+Robust statistics + RR + L3,0.2,Shared,I48,534,235,235
+Robust statistics + RR + L3,0.2,Shared,I49,41,26,27
+Robust statistics + RR + L3,0.2,Shared,I50,13,0,4
+Robust statistics + RR + L3,0.2,Shared,I51,965,803,803
+Robust statistics + RR + L3,0.2,Shared,I52,137,137,137
+Robust statistics + RR + L3,0.2,Shared,I53,1130,1107,1111
+Robust statistics + RR + L3,0.2,Shared,I54,1580,14,22
+Robust statistics + RR + L3,0.2,Shared,I55,1706,10,17
+Robust statistics + RR + L3,0.2,Shared,I56,642,5,7
+Robust statistics + RR + L3,0.2,Shared,I57,17,8,21
+Robust statistics + RR + L3,0.2,Shared,I58,18,12,12
+Robust statistics + RR + L3,0.2,Shared,I59,101,71,81
+Robust statistics + RR + L3,0.2,Shared,I60,159,0,0
+Robust statistics + RR + L3,0.2,Shared,I61,0,0,0
+Robust statistics + RR + L3,0.2,Shared,I62,682,655,795
+Robust statistics + RR + L3,0.2,Shared,I63,114,111,138
+Robust statistics + RR + L3,0.2,Shared,I64,29,21,23
+Robust statistics + RR + L3,0.2,Shared,I65,387,349,382
+Robust statistics + RR + L3,0.2,Shared,I66,183,169,200
+Robust statistics + RR + L3,0.2,Shared,I67,592,522,531
+Robust statistics + RR + L3,0.2,Shared,I68,266,161,161
+Robust statistics + RR + L3,0.2,Shared,I69,190,167,167
+Robust statistics + RR + L3,0.2,Shared,I70,129,0,0
+Robust statistics + RR + L3,0.2,Shared,I71,92,0,0
+Robust statistics + RR + L3,0.2,Shared,I72,1142,386,386
+Robust statistics + RR + L3,0.2,Shared,I73,1992,70,70
+Robust statistics + RR + L3,0.2,Shared,I74,332,274,274
+Robust statistics + RR + L3,0.2,Shared,I75,621,613,613
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I01,922,326,344
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I02,269,194,229
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I03,254,124,125
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I04,248,93,121
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I05,219,202,247
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I06,249,7,9
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I07,271,1,1
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I08,385,341,351
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I09,300,41,41
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I10,363,83,83
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I11,211,4,4
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I12,281,6,6
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I13,230,230,230
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I14,187,64,64
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I15,264,3,3
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I16,153,2,2
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I17,161,21,27
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I18,496,346,366
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I19,795,764,850
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I20,260,51,111
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I21,219,8,8
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I22,305,98,185
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I23,221,13,13
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I24,430,6,6
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I25,172,4,5
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I26,151,4,4
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I27,734,720,720
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I28,172,4,4
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I29,657,619,783
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I30,600,599,756
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I31,1393,1139,1365
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I32,163,57,57
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I33,386,0,1
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I34,499,0,0
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I35,811,450,458
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I36,1275,441,450
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I37,450,449,452
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I38,544,529,545
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I39,313,312,313
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I40,273,92,92
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I41,164,1,1
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I42,1572,1552,1554
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I43,1119,1115,1120
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I44,677,676,684
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I45,488,488,491
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I46,458,410,422
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I47,348,92,93
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I48,423,235,235
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I49,215,26,27
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I50,300,0,4
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I51,828,802,803
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I52,175,137,137
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I53,1126,1107,1111
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I54,1216,14,22
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I55,1201,10,17
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I56,389,5,7
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I57,97,8,21
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I58,233,12,12
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I59,215,74,81
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I60,248,0,0
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I61,146,0,0
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I62,527,514,795
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I63,199,126,138
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I64,192,22,23
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I65,361,344,382
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I66,232,170,200
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I67,539,522,531
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I68,266,161,161
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I69,218,167,167
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I70,167,0,0
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I71,167,0,0
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I72,1104,386,386
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I73,1992,70,70
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I74,324,274,274
+Robust statistics + RR + L3,0.2,Minimum coverage + shared,I75,618,613,613
