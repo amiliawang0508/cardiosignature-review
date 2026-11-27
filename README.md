@@ -4,7 +4,7 @@
 
 ## Open the demo
 
-Open `index.html` directly in a browser. No account, installation, network access, or original ECG files are needed. Select a scoring model and review budget, then compare three queue policies. The candidate waveform panel shows automatically detected, resampled examples from the external cohort. The release demo video shows the same interface working.
+Open index.html in a browser to try the interactive demo.
 
 ## Evaluation
 
