@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CardioSignature Review</title>
+<style>
+:root{color-scheme:light;--bg:#eef3f7;--panel:#fff;--ink:#182e42;--muted:#506679;--line:#d6e1e9;--teal:#006b65;--teal-soft:#e7f7f4;--navy:#132e44;--warn:#95501a;--warn-soft:#fff5e7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #168b91;outline-offset:3px}
+.topbar{background:var(--navy);color:white}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;min-height:60px;padding:0 26px;max-width:1260px;margin:auto;gap:14px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.005em;white-space:nowrap}
+.mark{display:grid;place-items:center;background:#0d595a;color:#cffdf2;border:1px solid #53a7a1;border-radius:8px;width:31px;height:31px;font-size:21px;line-height:1}
+.topbar nav{display:flex;gap:22px}.topbar a{color:#e3f4f8;text-decoration:none;font-size:.88rem}.topbar a:hover{text-decoration:underline}
+main{max-width:1260px;margin:auto;padding:26px 26px 38px}
+.titleband{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:20px}
+h1{font-size:clamp(30px,5vw,43px);letter-spacing:-.045em;margin:0 0 5px;font-weight:720;line-height:1.15}
+h2{font-size:1.05rem;letter-spacing:-.015em;margin:0 0 12px}
+p{margin:0}header p,.muted,footer{color:var(--muted)}
+.cohort{font-size:.78rem;font-weight:650;color:#31546b;background:#e4edf5;border:1px solid #cbdbe8;border-radius:7px;padding:7px 10px;white-space:nowrap}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 17px;margin-bottom:13px;box-shadow:0 2px 5px #22395009;scroll-margin-top:12px}
+.controls,.stats,.grid{display:grid;gap:11px}.controls{grid-template-columns:1.3fr 1.2fr 1fr}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+label{display:grid;gap:5px;color:var(--muted);font-size:.82rem;font-weight:600}
+.meter{background:#f5f8fa;padding:10px 12px;border-radius:8px;border:1px solid #e0e9ef;min-width:0}
+.meter.primary{background:var(--teal-soft);border-color:#c7e8e1}.meter strong{font-size:clamp(20px,2.5vw,29px);font-weight:720;line-height:1.14;display:block;color:var(--navy);letter-spacing:-.038em;font-variant-numeric:tabular-nums}.meter.primary strong{color:var(--teal)}.meter span{font-size:.79rem;color:var(--muted);display:block;margin-top:4px}
+select,button{background:white;border:1px solid #b9cbd9;border-radius:6px;color:var(--ink);font:inherit;font-weight:550;padding:7px 9px;max-width:100%;min-width:0}
+select:hover,button:hover:not(:disabled){border-color:#559399}
+button{cursor:pointer;line-height:1.2}button:disabled{opacity:.43;cursor:default}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.85rem;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;border-bottom:1px solid #e3ebf0}th{color:var(--muted);font-weight:650;background:#f5f8fa}td:nth-child(n+2),th:nth-child(n+2){text-align:right}tbody tr.active td{color:var(--teal);background:#eef8f6;font-weight:670}
+.scroll{max-height:240px;overflow:auto}.scroll th{position:sticky;top:0;z-index:1}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:8px;margin-bottom:7px}.heading h2{margin:0}
+canvas{display:block;background:#fffafa;border:1px solid #efdde1;border-radius:7px;width:100%;height:auto;margin:9px 0}
+.subtle{font-size:.83rem;color:var(--muted)}.sample-controls{display:flex;align-items:center;gap:7px;margin-top:8px}
+.signal-label{display:inline-block;padding:3px 7px;margin:2px 0 2px;border-radius:5px;background:#e7f3fa;color:#264f68;font-size:.76rem;font-weight:670}.signal-label[data-kind="pvc"]{background:var(--teal-soft);color:var(--teal)}.signal-label[data-kind="unmatched"]{background:var(--warn-soft);color:var(--warn)}
+.record-link{background:transparent;color:var(--teal);padding:2px 4px;border-color:transparent}.record-link:hover:not(:disabled){background:var(--teal-soft)}
+footer{font-size:.8rem;line-height:1.5;margin-top:5px}
+@media(max-width:770px){main{padding:18px 12px}.topbar-inner{padding:0 12px}.topbar nav{gap:10px}.titleband{flex-wrap:wrap;gap:9px}.controls,.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.meter{padding:8px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+<div class="brand"><span class="mark" aria-hidden="true">∿</span> CardioSignature</div>
+<nav aria-label="Workspace"><a href="#review">Review queue</a><a href="#record-coverage">Coverage</a></nav>
+</div></div>
+<main>
+<header class="titleband"><div><h1>ECG review workspace</h1>
+<p>Prioritize candidate beats and compare coverage at a fixed review budget.</p></div>
+<span class="cohort" id="cohort"></span></header>
+<section class="panel" id="review" aria-label="Evaluation settings">
+<div class="controls"><label>Scoring model<select id="model"></select></label><label>Queue strategy<select id="queue"></select></label><label>Review budget<select id="budget"></select></label></div>
+<div class="stats" aria-live="polite">
+<div class="meter primary"><strong id="found"></strong><span>reference PVCs recovered</span></div>
+<div class="meter"><strong id="reviewed"></strong><span>candidate beats reviewed</span></div>
+<div class="meter"><strong id="coverage"></strong><span>recordings with a review slot</span></div>
+<div class="meter"><strong id="missed"></strong><span>reference PVCs outside the queue</span></div>
+</div></section>
+<div class="grid">
+<section class="panel">
+<h2>Same budget, three queues</h2>
+<table><thead><tr><th>Queue</th><th>PVCs found</th><th>Recall</th><th>Records</th></tr></thead><tbody id="comparisons"></tbody></table>
+<p class="subtle" style="margin-top:9px">The minimum-coverage queue reserves half of the selected percentage per recording, then allocates the remaining slots by score.</p>
+</section>
+<section class="panel">
+<div class="heading"><h2>Lead II · candidate waveform</h2><label>Recording<select id="recording"></select></label></div>
+<p class="subtle">Top candidates from the robust statistics + RR model. Amplitude scales per beat.</p>
+<canvas id="wave" width="580" height="165" role="img" aria-label="ECG window around an automatically detected candidate"></canvas>
+<span id="beat-label" class="signal-label"></span> <span id="annotation" class="subtle"></span>
+<div class="sample-controls"><button id="previous" aria-label="Previous candidate">←</button><button id="next" aria-label="Next candidate">→</button><span id="position" class="subtle"></span></div>
+</section>
+</div>
+<section class="panel" id="record-coverage">
+<h2>Coverage by recording</h2>
+<div class="scroll"><table><thead><tr><th>INCART recording</th><th>Candidates reviewed</th><th>PVCs found</th><th>Reference PVCs</th></tr></thead><tbody id="records"></tbody></table></div>
+</section>
+<footer>Retrospective research evaluation. The denominator includes PVCs missed by the beat detector. The waveform is a resampled snippet. <a href="https://physionet.org/content/incartdb/1.0.0/">INCART source and data license</a>.</footer>
+</main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent), el=id=>document.getElementById(id);
+const unique=items=>[...new Set(items)];
+const integer=n=>n.toLocaleString('en-US'), percent=n=>(n*100).toFixed(1)+'%';
+for(const name of unique(data.metrics.map(m=>m.model))) el('model').add(new Option(name, name));
+for(const name of unique(data.metrics.map(m=>m.queue))) el('queue').add(new Option(name, name));
+for(const n of unique(data.metrics.map(m=>m.budget))) el('budget').add(new Option(percent(n), n));
+for(const record of Object.keys(data.examples)) el('recording').add(new Option(record,record));
+el('model').value='Robust statistics + RR';el('queue').value='Minimum coverage + shared';el('budget').value='0.1';
+el('cohort').textContent='INCART · '+data.audit.length+' research recordings';
+const firstPVC=Object.keys(data.examples).find(r=>data.examples[r].some(x=>x.target));
+if(firstPVC) el('recording').value=firstPVC;
+const openingCandidate=data.examples[el('recording').value].findIndex(item=>item.target);
+function appendRow(body,values,active=false){
+  const row=document.createElement('tr');if(active)row.className='active';
+  values.forEach(value=>{const cell=document.createElement('td');cell.textContent=value;row.append(cell);});
+  body.append(row);
+}
+function update(){
+  const rows=data.metrics.filter(m=>m.model===el('model').value && m.budget===Number(el('budget').value));
+  const selection=rows.find(m=>m.queue===el('queue').value);
+  el('found').textContent=integer(selection.found)+' / '+integer(selection.reference_pvc);
+  el('reviewed').textContent=integer(selection.reviewed);
+  el('coverage').textContent=selection.records_reviewed+' / '+data.audit.length;
+  el('missed').textContent=integer(selection.reference_pvc-selection.found);
+  const comparisons=el('comparisons');comparisons.replaceChildren();
+  rows.forEach(m=>appendRow(comparisons,[m.queue,integer(m.found),percent(m.recall),m.records_reviewed],m===selection));
+  const table=el('records');table.replaceChildren();
+  data.records.filter(r=>r.model===selection.model && r.budget===selection.budget && r.queue===selection.queue)
+    .forEach(r=>{
+      appendRow(table,[r.record,integer(r.reviewed),integer(r.found),integer(r.reference_pvc)]);
+      const cell=table.lastElementChild.firstElementChild, link=document.createElement('button');
+      link.type='button';link.className='record-link';link.textContent=r.record;
+      link.setAttribute('aria-label','View waveform for '+r.record);
+      link.addEventListener('click',()=>{
+        el('recording').value=r.record;candidate=0;waveform();
+        el('recording').focus();
+      });
+      cell.replaceChildren(link);
+    });
+}
+let candidate=Math.max(0,openingCandidate);
+function waveform(){
+  const candidates=data.examples[el('recording').value];
+  const item=candidates[candidate];
+  if(!item){el('annotation').textContent='No eligible candidates';return;}
+  el('previous').disabled=candidate===0;el('next').disabled=candidate+1===candidates.length;
+  el('position').textContent=(candidate+1)+' / '+candidates.length;
+  const label=item.target?'Reference PVC':item.matched?'Other reference beat':'Unmatched detection';
+  el('beat-label').textContent=label;
+  el('beat-label').dataset.kind=item.target?'pvc':item.matched?'reference':'unmatched';
+  el('annotation').textContent=item.seconds.toFixed(2)+' s · Ranking score '+item.score.toFixed(3);
+  const canvas=el('wave'), ctx=canvas.getContext('2d'), w=canvas.width,h=canvas.height;
+  const values=item.wave, lo=Math.min(...values), hi=Math.max(...values);
+  const x=i=>22+i*(w-44)/(values.length-1),y=v=>14+(hi-v)/(hi-lo||1)*(h-37);
+  ctx.clearRect(0,0,w,h);ctx.lineWidth=1;
+  for(let i=16;i<h-17;i+=6){ctx.strokeStyle=(i-16)%30===0?'#ead0d5':'#f5e6e9';ctx.beginPath();ctx.moveTo(12,i);ctx.lineTo(w-12,i);ctx.stroke();}
+  for(let i=12;i<w-10;i+=6){ctx.strokeStyle=(i-12)%30===0?'#ead0d5':'#f5e6e9';ctx.beginPath();ctx.moveTo(i,15);ctx.lineTo(i,h-17);ctx.stroke();}
+  ctx.strokeStyle='#a66a7a';ctx.setLineDash([4,3]);ctx.beginPath();ctx.moveTo(x(22.5),12);ctx.lineTo(x(22.5),h-19);ctx.stroke();ctx.setLineDash([]);
+  ctx.strokeStyle='#184e59';ctx.lineWidth=2.25;ctx.beginPath();
+  values.forEach((v,i)=>i?ctx.lineTo(x(i),y(v)):ctx.moveTo(x(i),y(v)));ctx.stroke();
+  ctx.font='12px system-ui';ctx.fillStyle='#546676';ctx.fillText('−250 ms',18,h-5);ctx.fillText('450 ms',w-59,h-5);
+}
+['model','budget','queue'].forEach(id=>el(id).addEventListener('change',update));
+el('recording').addEventListener('change',()=>{candidate=0;waveform();});
+el('previous').addEventListener('click',()=>{candidate--;waveform();});
+el('next').addEventListener('click',()=>{candidate++;waveform();});
+update();waveform();
+</script></body></html>
